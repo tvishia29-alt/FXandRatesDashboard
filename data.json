@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T12:39:21.120016Z",
+  "generated_at": "2026-12-04T13:11:38.540058Z",
   "yields": {
     "US": {
       "y1m": null,
-      "y3m": null,
+      "y3m": 4.213,
       "y6m": null,
       "y1": null,
-      "y2": 4.773,
+      "y2": 4.469,
       "y3": null,
       "y5": 4.923,
       "y7": null,
@@ -15,6 +15,12 @@
       "y30": 5.418
     },
     "US_yf": {
+      "US_3M": {
+        "price": 4.213,
+        "prev_close": 4.215,
+        "change_pct": -0.05,
+        "timestamp": "2026-12-03 00:00:00"
+      },
       "US_5Y": {
         "price": 4.923,
         "prev_close": 4.919,
@@ -37,59 +43,59 @@
   },
   "commodities": {
     "gold": {
-      "price": 3670.1001,
-      "d1_pct": -2.67,
-      "w1_pct": 0.84,
-      "m1_pct": -9.89,
+      "price": 3665.7,
+      "d1_pct": -2.79,
+      "w1_pct": 0.72,
+      "m1_pct": -10.0,
       "unit": "$/oz"
     },
     "silver": {
-      "price": 43.85,
-      "d1_pct": -4.52,
-      "w1_pct": 1.58,
-      "m1_pct": -15.87,
+      "price": 43.7,
+      "d1_pct": -4.85,
+      "w1_pct": 1.23,
+      "m1_pct": -16.16,
       "unit": "$/oz"
     },
     "wti": {
-      "price": 82.1,
-      "d1_pct": -2.68,
-      "w1_pct": -1.18,
-      "m1_pct": -6.83,
+      "price": 82.47,
+      "d1_pct": -2.24,
+      "w1_pct": -0.73,
+      "m1_pct": -6.41,
       "unit": "$/bbl"
     },
     "brent": {
-      "price": 90.48,
-      "d1_pct": -2.65,
-      "w1_pct": -5.2,
-      "m1_pct": -4.38,
+      "price": 90.84,
+      "d1_pct": -2.26,
+      "w1_pct": -4.82,
+      "m1_pct": -3.99,
       "unit": "$/bbl"
     },
     "natgas": {
-      "price": 3.609,
-      "d1_pct": -1.37,
-      "w1_pct": 3.38,
-      "m1_pct": 21.97,
+      "price": 3.629,
+      "d1_pct": -0.82,
+      "w1_pct": 3.95,
+      "m1_pct": 22.64,
       "unit": "$/MMBtu"
     },
     "copper": {
-      "price": 5.581,
-      "d1_pct": -0.66,
-      "w1_pct": 1.16,
-      "m1_pct": -12.84,
+      "price": 5.565,
+      "d1_pct": -0.94,
+      "w1_pct": 0.87,
+      "m1_pct": -13.09,
       "unit": "$/lb"
     },
     "wheat": {
-      "price": 590.25,
-      "d1_pct": 5.12,
-      "w1_pct": 4.19,
-      "m1_pct": -1.38,
+      "price": 589.75,
+      "d1_pct": 5.03,
+      "w1_pct": 4.1,
+      "m1_pct": -1.46,
       "unit": "\u00a2/bu"
     },
     "corn": {
-      "price": 463.0,
-      "d1_pct": 2.89,
-      "w1_pct": 3.64,
-      "m1_pct": 4.22,
+      "price": 462.5,
+      "d1_pct": 2.78,
+      "w1_pct": 3.53,
+      "m1_pct": 4.11,
       "unit": "\u00a2/bu"
     }
   },
@@ -217,82 +223,82 @@
   },
   "fx": {
     "EURUSD": {
-      "price": 1.0807,
-      "d1_pct": -0.34,
-      "w1_pct": -1.5,
-      "m1_pct": -3.81
+      "price": 1.0804,
+      "d1_pct": -0.37,
+      "w1_pct": -1.53,
+      "m1_pct": -3.84
     },
     "GBPUSD": {
-      "price": 1.295,
-      "d1_pct": -0.51,
-      "w1_pct": -1.2,
-      "m1_pct": -3.91
+      "price": 1.2948,
+      "d1_pct": -0.53,
+      "w1_pct": -1.21,
+      "m1_pct": -3.92
     },
     "USDJPY": {
-      "price": 161.052,
-      "d1_pct": 0.3,
+      "price": 161.047,
+      "d1_pct": 0.29,
       "w1_pct": 1.11,
       "m1_pct": 1.7
     },
     "USDCHF": {
-      "price": 0.8536,
-      "d1_pct": 0.62,
-      "w1_pct": 2.29,
-      "m1_pct": 4.55
+      "price": 0.8539,
+      "d1_pct": 0.66,
+      "w1_pct": 2.33,
+      "m1_pct": 4.59
     },
     "AUDUSD": {
-      "price": 0.6573,
-      "d1_pct": -0.94,
-      "w1_pct": -0.94,
-      "m1_pct": -6.15
+      "price": 0.657,
+      "d1_pct": -0.99,
+      "w1_pct": -1.0,
+      "m1_pct": -6.2
     },
     "NZDUSD": {
-      "price": 0.5373,
-      "d1_pct": -1.06,
-      "w1_pct": -1.78,
-      "m1_pct": -4.47
+      "price": 0.5371,
+      "d1_pct": -1.11,
+      "w1_pct": -1.83,
+      "m1_pct": -4.51
     },
     "USDCAD": {
-      "price": 1.4276,
-      "d1_pct": 0.31,
-      "w1_pct": 0.22,
-      "m1_pct": 2.18
+      "price": 1.427,
+      "d1_pct": 0.27,
+      "w1_pct": 0.18,
+      "m1_pct": 2.14
     },
     "USDSEK": {
-      "price": 10.3917,
-      "d1_pct": 0.72,
-      "w1_pct": 1.8,
-      "m1_pct": 6.79
+      "price": 10.4021,
+      "d1_pct": 0.82,
+      "w1_pct": 1.91,
+      "m1_pct": 6.9
     },
     "USDNOK": {
-      "price": 9.9501,
+      "price": 9.9496,
       "d1_pct": 1.39,
-      "w1_pct": 1.99,
+      "w1_pct": 1.98,
       "m1_pct": 7.05
     },
     "USDCNY": {
-      "price": 6.6578,
-      "d1_pct": -0.04,
-      "w1_pct": -0.09,
-      "m1_pct": -0.23
+      "price": 6.6573,
+      "d1_pct": -0.05,
+      "w1_pct": -0.1,
+      "m1_pct": -0.24
     },
     "USDMXN": {
-      "price": 19.8011,
-      "d1_pct": 1.23,
-      "w1_pct": 0.5,
-      "m1_pct": 6.41
+      "price": 19.8043,
+      "d1_pct": 1.25,
+      "w1_pct": 0.52,
+      "m1_pct": 6.43
     },
     "USDBRL": {
-      "price": 5.6919,
-      "d1_pct": 1.86,
-      "w1_pct": 0.74,
-      "m1_pct": 4.27
+      "price": 5.7025,
+      "d1_pct": 2.05,
+      "w1_pct": 0.92,
+      "m1_pct": 4.47
     },
     "USDZAR": {
-      "price": 17.4533,
-      "d1_pct": 0.56,
-      "w1_pct": -0.39,
-      "m1_pct": 6.41
+      "price": 17.4835,
+      "d1_pct": 0.73,
+      "w1_pct": -0.22,
+      "m1_pct": 6.59
     },
     "USDINR": {
       "price": 92.97,
@@ -301,40 +307,40 @@
       "m1_pct": -1.64
     },
     "USDKRW": {
-      "price": 1320.38,
-      "d1_pct": -0.39,
-      "w1_pct": -1.72,
-      "m1_pct": -1.47
+      "price": 1319.17,
+      "d1_pct": -0.48,
+      "w1_pct": -1.81,
+      "m1_pct": -1.56
     },
     "USDTRY": {
-      "price": 50.9936,
+      "price": 50.9938,
       "d1_pct": 0.21,
       "w1_pct": 0.43,
       "m1_pct": 1.91
     },
     "USDPLN": {
-      "price": 4.1154,
-      "d1_pct": 0.86,
-      "w1_pct": 0.92,
-      "m1_pct": 5.48
+      "price": 4.1191,
+      "d1_pct": 0.95,
+      "w1_pct": 1.01,
+      "m1_pct": 5.57
     },
     "USDHUF": {
-      "price": 342.027,
-      "d1_pct": 0.73,
-      "w1_pct": 1.13,
-      "m1_pct": 6.16
+      "price": 342.174,
+      "d1_pct": 0.77,
+      "w1_pct": 1.18,
+      "m1_pct": 6.21
     },
     "USDCZK": {
-      "price": 22.5717,
-      "d1_pct": 0.66,
-      "w1_pct": 1.46,
-      "m1_pct": 4.53
+      "price": 22.5855,
+      "d1_pct": 0.72,
+      "w1_pct": 1.53,
+      "m1_pct": 4.59
     },
     "USDSGD": {
-      "price": 1.2962,
-      "d1_pct": 0.19,
-      "w1_pct": 0.47,
-      "m1_pct": 1.37
+      "price": 1.2964,
+      "d1_pct": 0.2,
+      "w1_pct": 0.48,
+      "m1_pct": 1.38
     },
     "USDIDR": {
       "price": 18400.0,
@@ -343,13 +349,13 @@
       "m1_pct": 5.09
     },
     "USDTHB": {
-      "price": 34.02,
-      "d1_pct": 0.03,
-      "w1_pct": 0.0,
-      "m1_pct": 1.25
+      "price": 34.03,
+      "d1_pct": 0.06,
+      "w1_pct": 0.03,
+      "m1_pct": 1.28
     },
     "DXY": {
-      "price": 105.197,
+      "price": 105.199,
       "d1_pct": 0.15,
       "w1_pct": 1.14,
       "m1_pct": 3.63
@@ -357,9 +363,9 @@
   },
   "volatility": {
     "VIX (S&P 500 Vol)": {
-      "price": 20.08,
+      "price": 20.0,
       "prev_close": 18.46,
-      "change_pct": 8.78,
+      "change_pct": 8.34,
       "timestamp": "2026-12-04 00:00:00"
     },
     "VXN (Nasdaq Vol)": {
@@ -407,10 +413,10 @@
       "duration": "short"
     },
     "UK Gilts": {
-      "price": 9.5025,
-      "d1_pct": 0.37,
-      "w1_pct": 0.03,
-      "m1_pct": -0.12,
+      "price": 9.5,
+      "d1_pct": 0.34,
+      "w1_pct": 0.0,
+      "m1_pct": -0.15,
       "country": "UK",
       "duration": "mixed"
     },
@@ -432,6 +438,20 @@
     }
   },
   "news": [
+    {
+      "headline": "Read this before giving an AI agent access to your bank account. You\u2019ll be on the hook if it misuses your money.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/read-this-before-giving-an-ai-agent-access-to-your-bank-account-youll-be-on-the-hook-if-it-misuses-your-money-6150041c?mod=mw_rss_topstories",
+      "datetime": 1796389200,
+      "category": "general"
+    },
+    {
+      "headline": "What the swarm of interest-rate hikes gathering on the horizon means for the stock market right now",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories",
+      "datetime": 1796388480,
+      "category": "general"
+    },
     {
       "headline": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
       "source": "MarketWatch",
@@ -489,20 +509,6 @@
       "category": "general"
     },
     {
-      "headline": "Warren Buffett wanted the richest Americans to pay more in taxes. \u2018He changed the conversation, but he didn\u2019t change the tax code.\u2019",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e?mod=mw_rss_topstories",
-      "datetime": 1796386080,
-      "category": "general"
-    },
-    {
-      "headline": "More dads are using paternity leave to save their families thousands of dollars \u2014 but they still have to win the \u2018boss lottery\u2019",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
-      "datetime": 1796385960,
-      "category": "general"
-    },
-    {
       "headline": "OECD upgrades UK growth outlook but  says inflation risks remain",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
@@ -527,7 +533,7 @@
       "headline": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "datetime": 1796368592,
+      "datetime": 1796388068,
       "category": "general"
     },
     {
