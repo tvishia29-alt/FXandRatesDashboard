@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-08T22:04:54.944382Z",
+  "generated_at": "2026-12-09T00:07:28.774909Z",
   "yields": {
     "US": {
       "y1m": null,
       "y3m": 4.247,
       "y6m": null,
       "y1": null,
-      "y2": null,
+      "y2": 4.463,
       "y3": null,
-      "y5": null,
+      "y5": 4.848,
       "y7": null,
       "y10": 5.004,
       "y20": null,
@@ -19,6 +19,12 @@
         "price": 4.247,
         "prev_close": 4.232,
         "change_pct": 0.35,
+        "timestamp": "2026-12-08 00:00:00"
+      },
+      "US_5Y": {
+        "price": 4.848,
+        "prev_close": 4.837,
+        "change_pct": 0.23,
         "timestamp": "2026-12-08 00:00:00"
       },
       "US_10Y": {
@@ -37,45 +43,45 @@
   },
   "commodities": {
     "gold": {
-      "price": 3782.8,
-      "d1_pct": -0.05,
-      "w1_pct": 4.28,
-      "m1_pct": -7.17,
+      "price": 3775.2,
+      "d1_pct": -0.25,
+      "w1_pct": 4.07,
+      "m1_pct": -7.35,
       "unit": "$/oz"
     },
     "silver": {
-      "price": 45.24,
-      "d1_pct": 1.36,
-      "w1_pct": 5.71,
-      "m1_pct": -12.67,
+      "price": 44.96,
+      "d1_pct": 0.73,
+      "w1_pct": 5.05,
+      "m1_pct": -13.21,
       "unit": "$/oz"
     },
     "wti": {
-      "price": 82.27,
-      "d1_pct": 0.83,
-      "w1_pct": -4.79,
-      "m1_pct": -9.42,
+      "price": 82.15,
+      "d1_pct": 0.69,
+      "w1_pct": -4.93,
+      "m1_pct": -9.56,
       "unit": "$/bbl"
     },
     "brent": {
-      "price": 90.7,
-      "d1_pct": 0.9,
-      "w1_pct": -4.31,
-      "m1_pct": -7.75,
+      "price": 90.67,
+      "d1_pct": 0.87,
+      "w1_pct": -4.35,
+      "m1_pct": -7.78,
       "unit": "$/bbl"
     },
     "natgas": {
-      "price": 3.598,
-      "d1_pct": 3.48,
-      "w1_pct": 3.24,
-      "m1_pct": 20.01,
+      "price": 3.597,
+      "d1_pct": 3.45,
+      "w1_pct": 3.21,
+      "m1_pct": 19.98,
       "unit": "$/MMBtu"
     },
     "copper": {
-      "price": 5.581,
-      "d1_pct": 2.05,
-      "w1_pct": 1.4,
-      "m1_pct": -10.24,
+      "price": 5.561,
+      "d1_pct": 1.68,
+      "w1_pct": 1.04,
+      "m1_pct": -10.57,
       "unit": "$/lb"
     },
     "wheat": {
@@ -217,142 +223,142 @@
   },
   "fx": {
     "EURUSD": {
-      "price": 1.0864,
-      "d1_pct": 0.39,
-      "w1_pct": -0.18,
-      "m1_pct": -2.54
+      "price": 1.0867,
+      "d1_pct": -0.04,
+      "w1_pct": 0.08,
+      "m1_pct": -3.17
     },
     "GBPUSD": {
-      "price": 1.3014,
-      "d1_pct": 0.23,
-      "w1_pct": -0.21,
-      "m1_pct": -2.59
+      "price": 1.3015,
+      "d1_pct": 0.12,
+      "w1_pct": -0.01,
+      "m1_pct": -3.18
     },
     "USDJPY": {
-      "price": 160.699,
-      "d1_pct": -0.03,
-      "w1_pct": 0.68,
-      "m1_pct": 1.52
+      "price": 160.786,
+      "d1_pct": 0.28,
+      "w1_pct": 0.05,
+      "m1_pct": 1.77
     },
     "USDCHF": {
-      "price": 0.8548,
-      "d1_pct": 0.14,
-      "w1_pct": 1.59,
-      "m1_pct": 4.3
+      "price": 0.856,
+      "d1_pct": 0.43,
+      "w1_pct": 1.05,
+      "m1_pct": 4.45
     },
     "AUDUSD": {
-      "price": 0.6581,
-      "d1_pct": -0.08,
-      "w1_pct": -0.49,
-      "m1_pct": -4.19
+      "price": 0.6579,
+      "d1_pct": -0.01,
+      "w1_pct": -0.66,
+      "m1_pct": -4.94
     },
     "NZDUSD": {
-      "price": 0.5412,
-      "d1_pct": 0.63,
-      "w1_pct": -0.29,
-      "m1_pct": -2.63
+      "price": 0.5415,
+      "d1_pct": 0.28,
+      "w1_pct": -0.0,
+      "m1_pct": -3.91
     },
     "USDCAD": {
       "price": 1.4248,
-      "d1_pct": 0.13,
-      "w1_pct": -0.23,
+      "d1_pct": -0.02,
+      "w1_pct": -0.17,
       "m1_pct": 0.92
     },
     "USDSEK": {
-      "price": 10.3333,
-      "d1_pct": -0.41,
-      "w1_pct": 0.36,
-      "m1_pct": 4.47
+      "price": 10.3494,
+      "d1_pct": 0.27,
+      "w1_pct": 0.39,
+      "m1_pct": 5.62
     },
     "USDNOK": {
-      "price": 9.8363,
-      "d1_pct": -0.86,
-      "w1_pct": 0.02,
-      "m1_pct": 3.99
+      "price": 9.8595,
+      "d1_pct": -0.35,
+      "w1_pct": 0.42,
+      "m1_pct": 4.88
     },
     "USDCNY": {
-      "price": 6.6738,
-      "d1_pct": 0.06,
-      "w1_pct": 0.15,
-      "m1_pct": -0.03
+      "price": 6.6661,
+      "d1_pct": -0.06,
+      "w1_pct": 0.03,
+      "m1_pct": -0.15
     },
     "USDMXN": {
-      "price": 19.853,
-      "d1_pct": 0.53,
-      "w1_pct": 0.88,
-      "m1_pct": 6.52
+      "price": 19.869,
+      "d1_pct": 0.19,
+      "w1_pct": 1.08,
+      "m1_pct": 7.21
     },
     "USDBRL": {
       "price": 5.7181,
-      "d1_pct": 0.31,
-      "w1_pct": 2.71,
-      "m1_pct": 3.9
+      "d1_pct": 0.52,
+      "w1_pct": 2.28,
+      "m1_pct": 3.8
     },
     "USDZAR": {
-      "price": 17.4261,
-      "d1_pct": 0.15,
-      "w1_pct": 0.39,
-      "m1_pct": 5.39
+      "price": 17.4318,
+      "d1_pct": 0.27,
+      "w1_pct": 0.11,
+      "m1_pct": 6.41
     },
     "USDINR": {
-      "price": 92.525,
-      "d1_pct": -0.48,
-      "w1_pct": 0.28,
-      "m1_pct": -1.47
+      "price": 92.7273,
+      "d1_pct": -0.26,
+      "w1_pct": 0.5,
+      "m1_pct": -1.25
     },
     "USDKRW": {
-      "price": 1318.11,
-      "d1_pct": 0.17,
-      "w1_pct": -0.44,
-      "m1_pct": -3.27
+      "price": 1320.4399,
+      "d1_pct": 0.67,
+      "w1_pct": -0.53,
+      "m1_pct": -1.74
     },
     "USDTRY": {
-      "price": 51.0516,
-      "d1_pct": 0.14,
-      "w1_pct": 0.44,
-      "m1_pct": 1.85
+      "price": 51.0568,
+      "d1_pct": 0.07,
+      "w1_pct": 0.4,
+      "m1_pct": 1.67
     },
     "USDPLN": {
-      "price": 4.0936,
-      "d1_pct": -0.38,
-      "w1_pct": -0.15,
-      "m1_pct": 3.91
+      "price": 4.0995,
+      "d1_pct": 0.72,
+      "w1_pct": 0.33,
+      "m1_pct": 4.93
     },
     "USDHUF": {
-      "price": 338.87,
-      "d1_pct": -0.5,
-      "w1_pct": -0.03,
-      "m1_pct": 4.22
+      "price": 339.04,
+      "d1_pct": 0.04,
+      "w1_pct": -0.08,
+      "m1_pct": 5.14
     },
     "USDCZK": {
-      "price": 22.4953,
-      "d1_pct": -0.04,
-      "w1_pct": 0.46,
-      "m1_pct": 3.14
+      "price": 22.5293,
+      "d1_pct": 0.44,
+      "w1_pct": 0.6,
+      "m1_pct": 3.92
     },
     "USDSGD": {
-      "price": 1.2922,
-      "d1_pct": -0.28,
-      "w1_pct": 0.16,
-      "m1_pct": 0.76
+      "price": 1.2932,
+      "d1_pct": 0.04,
+      "w1_pct": 0.02,
+      "m1_pct": 1.13
     },
     "USDIDR": {
-      "price": 18311.0,
-      "d1_pct": -0.37,
-      "w1_pct": 0.34,
-      "m1_pct": 1.19
+      "price": 18381.0996,
+      "d1_pct": 0.01,
+      "w1_pct": 0.72,
+      "m1_pct": 1.58
     },
     "USDTHB": {
-      "price": 33.81,
-      "d1_pct": -0.47,
-      "w1_pct": -0.25,
-      "m1_pct": 0.85
+      "price": 33.82,
+      "d1_pct": -0.09,
+      "w1_pct": -0.32,
+      "m1_pct": 1.29
     },
     "DXY": {
-      "price": 104.735,
-      "d1_pct": 0.09,
-      "w1_pct": 0.01,
-      "m1_pct": 2.38
+      "price": 104.753,
+      "d1_pct": 0.11,
+      "w1_pct": 0.03,
+      "m1_pct": 2.4
     }
   },
   "volatility": {
@@ -407,18 +413,18 @@
       "duration": "short"
     },
     "UK Gilts": {
-      "price": 9.56,
+      "price": 9.54,
       "d1_pct": 0.21,
-      "w1_pct": 1.06,
-      "m1_pct": 0.43,
+      "w1_pct": 0.34,
+      "m1_pct": 0.48,
       "country": "UK",
       "duration": "mixed"
     },
     "Eurozone Govt Bonds": {
-      "price": 130.135,
-      "d1_pct": 0.29,
-      "w1_pct": 2.87,
-      "m1_pct": 2.08,
+      "price": 129.76,
+      "d1_pct": 0.58,
+      "w1_pct": 1.49,
+      "m1_pct": 2.05,
       "country": "Eurozone",
       "duration": "mixed"
     },
@@ -433,10 +439,52 @@
   },
   "news": [
     {
-      "headline": "Lululemon has gotten off to a tough start this holiday season",
+      "headline": "Lululemon is staring down yet another reset: \u2018Our beloved icons became stale\u2019",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
-      "datetime": 1796767200,
+      "datetime": 1796774100,
+      "category": "general"
+    },
+    {
+      "headline": "Tesla\u2019s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
+      "datetime": 1796771700,
+      "category": "general"
+    },
+    {
+      "headline": "Micron is gearing up for a historic stock-buyback push, \u2018but nobody believes it,\u2019 analyst says",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
+      "datetime": 1796768760,
+      "category": "general"
+    },
+    {
+      "headline": "A new batch of SpaceX shares will soon hit the market. Here\u2019s what to know about the next lockup expiration.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
+      "datetime": 1796768640,
+      "category": "general"
+    },
+    {
+      "headline": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+      "datetime": 1796768400,
+      "category": "general"
+    },
+    {
+      "headline": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+      "datetime": 1796768160,
+      "category": "general"
+    },
+    {
+      "headline": "Investors are anxious ahead of the Federal Reserve\u2019s interest-rate decision. These charts show why.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
+      "datetime": 1796767560,
       "category": "general"
     },
     {
@@ -454,13 +502,6 @@
       "category": "general"
     },
     {
-      "headline": "Aside from tech, U.S. stocks are actually holding up this quarter",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
-      "datetime": 1796765160,
-      "category": "general"
-    },
-    {
       "headline": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
@@ -468,38 +509,10 @@
       "category": "general"
     },
     {
-      "headline": "How to stop money anxiety from ruining your holidays \u2014 without ignoring your finances",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
-      "datetime": 1796762400,
-      "category": "general"
-    },
-    {
-      "headline": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-      "datetime": 1796759760,
-      "category": "general"
-    },
-    {
-      "headline": "Trump failed to stop rising trade deficits \u2014 but there\u2019s a big silver lining for the U.S. economy",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big-silver-lining-for-the-u-s-economy-91b0938a?mod=mw_rss_topstories",
-      "datetime": 1796758980,
-      "category": "general"
-    },
-    {
-      "headline": "Tired of AI whiplash? Buy these 4 \u2018chokepoint\u2019 stocks instead, according to one fund manager.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
-      "datetime": 1796757120,
-      "category": "general"
-    },
-    {
-      "headline": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
-      "datetime": 1796755440,
+      "headline": "Millions of people will get a \u00a310 Christmas bonus - who gets it and when?",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+      "datetime": 1796774411,
       "category": "general"
     },
     {
@@ -531,17 +544,17 @@
       "category": "general"
     },
     {
+      "headline": "A resurgence for the soap that grows on trees",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+      "datetime": 1796774408,
+      "category": "general"
+    },
+    {
       "headline": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
       "datetime": 1796725037,
-      "category": "general"
-    },
-    {
-      "headline": "India to release bulk whisky held in trade tariff row",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
-      "datetime": 1796728402,
       "category": "general"
     },
     {
@@ -552,30 +565,23 @@
       "category": "general"
     },
     {
+      "headline": "India to release bulk whisky held in trade tariff row",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+      "datetime": 1796728402,
+      "category": "general"
+    },
+    {
       "headline": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
       "datetime": 1796729744,
       "category": "general"
-    },
-    {
-      "headline": "Social media to be banned for under-16s from May",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-      "datetime": 1796682603,
-      "category": "general"
-    },
-    {
-      "headline": "More than 10,000 homes built on flood-risk land this year",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss",
-      "datetime": 1796693412,
-      "category": "general"
     }
   ],
   "calendar": [
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "time": "08:30",
       "ctry": "\ud83c\uddfa\ud83c\uddf8",
       "ev": "[Calendar sources unavailable]",
