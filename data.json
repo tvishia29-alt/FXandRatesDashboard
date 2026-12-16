@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:03:26.368412Z",
+  "generated_at": "2026-12-16T04:02:40.558913Z",
   "yields": {
     "US": {
       "y1m": null,
@@ -10,7 +10,7 @@
       "y3": null,
       "y5": 4.673,
       "y7": null,
-      "y10": null,
+      "y10": 4.839,
       "y20": null,
       "y30": 5.243
     },
@@ -27,6 +27,12 @@
         "change_pct": -0.68,
         "timestamp": "2026-12-15 00:00:00"
       },
+      "US_10Y": {
+        "price": 4.839,
+        "prev_close": 4.859,
+        "change_pct": -0.41,
+        "timestamp": "2026-12-15 00:00:00"
+      },
       "US_30Y": {
         "price": 5.243,
         "prev_close": 5.242,
@@ -37,45 +43,45 @@
   },
   "commodities": {
     "gold": {
-      "price": 3704.3999,
-      "d1_pct": 0.4,
-      "w1_pct": -2.44,
-      "m1_pct": -4.68,
+      "price": 3711.0,
+      "d1_pct": 0.58,
+      "w1_pct": -2.27,
+      "m1_pct": -4.51,
       "unit": "$/oz"
     },
     "silver": {
-      "price": 42.45,
-      "d1_pct": 1.73,
-      "w1_pct": -5.51,
-      "m1_pct": -13.42,
+      "price": 42.875,
+      "d1_pct": 2.74,
+      "w1_pct": -4.56,
+      "m1_pct": -12.56,
       "unit": "$/oz"
     },
     "wti": {
-      "price": 76.25,
-      "d1_pct": -1.64,
-      "w1_pct": -7.34,
-      "m1_pct": -13.9,
+      "price": 76.68,
+      "d1_pct": -1.08,
+      "w1_pct": -6.82,
+      "m1_pct": -13.41,
       "unit": "$/bbl"
     },
     "brent": {
-      "price": 82.12,
-      "d1_pct": -3.14,
-      "w1_pct": -9.51,
-      "m1_pct": -14.32,
+      "price": 82.52,
+      "d1_pct": -2.67,
+      "w1_pct": -9.07,
+      "m1_pct": -13.9,
       "unit": "$/bbl"
     },
     "natgas": {
-      "price": 3.918,
-      "d1_pct": -0.53,
-      "w1_pct": 8.62,
-      "m1_pct": 21.3,
+      "price": 3.893,
+      "d1_pct": -1.17,
+      "w1_pct": 7.93,
+      "m1_pct": 20.53,
       "unit": "$/MMBtu"
     },
     "copper": {
-      "price": 5.273,
-      "d1_pct": 0.73,
-      "w1_pct": -4.17,
-      "m1_pct": -13.27,
+      "price": 5.351,
+      "d1_pct": 2.22,
+      "w1_pct": -2.75,
+      "m1_pct": -11.98,
       "unit": "$/lb"
     },
     "wheat": {
@@ -86,10 +92,10 @@
       "unit": "\u00a2/bu"
     },
     "corn": {
-      "price": 442.0,
-      "d1_pct": 3.94,
-      "w1_pct": 1.14,
-      "m1_pct": -0.79,
+      "price": 442.5,
+      "d1_pct": 4.06,
+      "w1_pct": 1.26,
+      "m1_pct": -0.67,
       "unit": "\u00a2/bu"
     }
   },
@@ -217,124 +223,124 @@
   },
   "fx": {
     "EURUSD": {
-      "price": 1.0757,
-      "d1_pct": 0.13,
-      "w1_pct": -1.0,
-      "m1_pct": -2.19
+      "price": 1.0746,
+      "d1_pct": 0.02,
+      "w1_pct": -1.11,
+      "m1_pct": -2.3
     },
     "GBPUSD": {
-      "price": 1.2831,
-      "d1_pct": -0.14,
-      "w1_pct": -1.42,
-      "m1_pct": -2.68
+      "price": 1.2824,
+      "d1_pct": -0.19,
+      "w1_pct": -1.48,
+      "m1_pct": -2.73
     },
     "USDJPY": {
-      "price": 161.704,
-      "d1_pct": -0.04,
-      "w1_pct": 0.6,
-      "m1_pct": 1.37
+      "price": 161.953,
+      "d1_pct": 0.12,
+      "w1_pct": 0.76,
+      "m1_pct": 1.52
     },
     "USDCHF": {
-      "price": 0.8684,
-      "d1_pct": 0.21,
-      "w1_pct": 1.47,
-      "m1_pct": 3.41
+      "price": 0.8699,
+      "d1_pct": 0.39,
+      "w1_pct": 1.65,
+      "m1_pct": 3.59
     },
     "AUDUSD": {
-      "price": 0.6425,
-      "d1_pct": -0.44,
-      "w1_pct": -2.3,
-      "m1_pct": -4.63
+      "price": 0.643,
+      "d1_pct": -0.37,
+      "w1_pct": -2.23,
+      "m1_pct": -4.56
     },
     "NZDUSD": {
-      "price": 0.5357,
-      "d1_pct": 0.15,
-      "w1_pct": -1.03,
-      "m1_pct": -2.61
+      "price": 0.5352,
+      "d1_pct": 0.06,
+      "w1_pct": -1.12,
+      "m1_pct": -2.7
     },
     "USDCAD": {
-      "price": 1.4428,
-      "d1_pct": 0.01,
-      "w1_pct": 1.27,
-      "m1_pct": 0.92
+      "price": 1.444,
+      "d1_pct": 0.09,
+      "w1_pct": 1.35,
+      "m1_pct": 1.0
     },
     "USDSEK": {
-      "price": 10.5423,
-      "d1_pct": 0.06,
-      "w1_pct": 1.9,
-      "m1_pct": 4.4
+      "price": 10.5534,
+      "d1_pct": 0.16,
+      "w1_pct": 2.0,
+      "m1_pct": 4.51
     },
     "USDNOK": {
-      "price": 10.0996,
-      "d1_pct": 0.38,
-      "w1_pct": 2.43,
-      "m1_pct": 4.63
+      "price": 10.1053,
+      "d1_pct": 0.44,
+      "w1_pct": 2.48,
+      "m1_pct": 4.69
     },
     "USDCNY": {
-      "price": 6.7076,
-      "d1_pct": 0.44,
-      "w1_pct": 0.5,
-      "m1_pct": 0.65
+      "price": 6.7088,
+      "d1_pct": 0.46,
+      "w1_pct": 0.52,
+      "m1_pct": 0.67
     },
     "USDMXN": {
-      "price": 19.9227,
-      "d1_pct": 0.63,
-      "w1_pct": 0.27,
-      "m1_pct": 7.59
+      "price": 19.9001,
+      "d1_pct": 0.51,
+      "w1_pct": 0.16,
+      "m1_pct": 7.46
     },
     "USDBRL": {
-      "price": 5.7826,
-      "d1_pct": 0.23,
-      "w1_pct": 1.26,
-      "m1_pct": 0.0
+      "price": 5.785,
+      "d1_pct": 0.27,
+      "w1_pct": 1.3,
+      "m1_pct": 0.04
     },
     "USDZAR": {
-      "price": 17.6628,
-      "d1_pct": 0.27,
-      "w1_pct": 1.33,
-      "m1_pct": 4.13
+      "price": 17.6482,
+      "d1_pct": 0.19,
+      "w1_pct": 1.24,
+      "m1_pct": 4.05
     },
     "USDINR": {
-      "price": 91.98,
-      "d1_pct": -0.22,
-      "w1_pct": -0.61,
-      "m1_pct": -2.11
+      "price": 92.04,
+      "d1_pct": -0.16,
+      "w1_pct": -0.54,
+      "m1_pct": -2.05
     },
     "USDKRW": {
-      "price": 1355.28,
-      "d1_pct": 2.42,
-      "w1_pct": 2.89,
-      "m1_pct": 1.47
+      "price": 1350.6,
+      "d1_pct": 2.07,
+      "w1_pct": 2.53,
+      "m1_pct": 1.12
     },
     "USDTRY": {
-      "price": 51.2764,
+      "price": 51.2757,
       "d1_pct": 0.23,
       "w1_pct": 0.41,
       "m1_pct": 1.7
     },
     "USDPLN": {
-      "price": 4.1437,
-      "d1_pct": -0.25,
-      "w1_pct": 1.11,
-      "m1_pct": 3.57
+      "price": 4.1466,
+      "d1_pct": -0.18,
+      "w1_pct": 1.19,
+      "m1_pct": 3.64
     },
     "USDHUF": {
-      "price": 341.92,
-      "d1_pct": -0.07,
-      "w1_pct": 0.93,
-      "m1_pct": 3.3
+      "price": 342.31,
+      "d1_pct": 0.04,
+      "w1_pct": 1.04,
+      "m1_pct": 3.42
     },
     "USDCZK": {
-      "price": 22.777,
-      "d1_pct": -0.07,
-      "w1_pct": 1.13,
-      "m1_pct": 2.66
+      "price": 22.798,
+      "d1_pct": 0.02,
+      "w1_pct": 1.22,
+      "m1_pct": 2.76
     },
     "USDSGD": {
-      "price": 1.3006,
-      "d1_pct": 0.12,
-      "w1_pct": 0.58,
-      "m1_pct": 0.9
+      "price": 1.3013,
+      "d1_pct": 0.17,
+      "w1_pct": 0.63,
+      "m1_pct": 0.95
     },
     "USDIDR": {
       "price": 18328.0,
@@ -343,16 +349,16 @@
       "m1_pct": 4.16
     },
     "USDTHB": {
-      "price": 33.99,
-      "d1_pct": -0.18,
-      "w1_pct": 0.47,
-      "m1_pct": 0.32
+      "price": 33.98,
+      "d1_pct": -0.21,
+      "w1_pct": 0.44,
+      "m1_pct": 0.3
     },
     "DXY": {
-      "price": 105.822,
-      "d1_pct": -0.09,
-      "w1_pct": 1.03,
-      "m1_pct": 2.33
+      "price": 105.98,
+      "d1_pct": 0.06,
+      "w1_pct": 1.18,
+      "m1_pct": 2.49
     }
   },
   "volatility": {
@@ -433,6 +439,20 @@
   },
   "news": [
     {
+      "headline": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it\u2019s mine. What can I do?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+      "datetime": 1797388200,
+      "category": "general"
+    },
+    {
+      "headline": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+      "datetime": 1797387300,
+      "category": "general"
+    },
+    {
       "headline": "Warren Buffett left 99% of his estate to charity \u2014 but that\u2019s not even the most surprising part of his will",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
@@ -451,13 +471,6 @@
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
       "datetime": 1797380100,
-      "category": "general"
-    },
-    {
-      "headline": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-      "datetime": 1797377460,
       "category": "general"
     },
     {
@@ -496,17 +509,17 @@
       "category": "general"
     },
     {
-      "headline": "A blood test that screens for several cancers could soon be covered by Medicare",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/a-blood-test-that-screens-for-several-cancers-could-soon-be-covered-by-medicare-9d07cf44?mod=mw_rss_topstories",
-      "datetime": 1797368820,
-      "category": "general"
-    },
-    {
       "headline": "Tesco plans grocery deliveries by drone",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
       "datetime": 1797380163,
+      "category": "general"
+    },
+    {
+      "headline": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+      "datetime": 1797390046,
       "category": "general"
     },
     {
@@ -531,17 +544,17 @@
       "category": "general"
     },
     {
-      "headline": "Meet the supermarket bargain hunters doing Christmas dinner for under \u00a320",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
-      "datetime": 1797347664,
-      "category": "general"
-    },
-    {
       "headline": "Will the Nvidia scandal help rival chip makers?",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
       "datetime": 1797292993,
+      "category": "general"
+    },
+    {
+      "headline": "Meet the supermarket bargain hunters doing Christmas dinner for under \u00a320",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+      "datetime": 1797347664,
       "category": "general"
     },
     {
@@ -563,13 +576,6 @@
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
       "datetime": 1797345022,
-      "category": "general"
-    },
-    {
-      "headline": "UK electric vehicle sales target to be cut by government",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
-      "datetime": 1797341511,
       "category": "general"
     }
   ],
