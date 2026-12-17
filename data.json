@@ -1,87 +1,81 @@
 {
-  "generated_at": "2026-12-17T14:09:30.439516Z",
+  "generated_at": "2026-12-17T14:35:38.518808Z",
   "yields": {
     "US": {
       "y1m": null,
-      "y3m": 4.275,
+      "y3m": 4.28,
       "y6m": null,
       "y1": null,
-      "y2": 4.455,
+      "y2": 4.459,
       "y3": null,
-      "y5": 4.775,
+      "y5": 4.777,
       "y7": null,
-      "y10": 4.947,
+      "y10": null,
       "y20": null,
-      "y30": 5.342
+      "y30": 5.347
     },
     "US_yf": {
       "US_3M": {
-        "price": 4.275,
+        "price": 4.28,
         "prev_close": 4.275,
-        "change_pct": 0.0,
+        "change_pct": 0.12,
         "timestamp": "2026-12-17 00:00:00"
       },
       "US_5Y": {
-        "price": 4.775,
+        "price": 4.777,
         "prev_close": 4.725,
-        "change_pct": 1.06,
-        "timestamp": "2026-12-17 00:00:00"
-      },
-      "US_10Y": {
-        "price": 4.947,
-        "prev_close": 4.895,
-        "change_pct": 1.06,
+        "change_pct": 1.1,
         "timestamp": "2026-12-17 00:00:00"
       },
       "US_30Y": {
-        "price": 5.342,
+        "price": 5.347,
         "prev_close": 5.298,
-        "change_pct": 0.83,
+        "change_pct": 0.92,
         "timestamp": "2026-12-17 00:00:00"
       }
     }
   },
   "commodities": {
     "gold": {
-      "price": 3693.7,
-      "d1_pct": 1.51,
-      "w1_pct": -1.39,
-      "m1_pct": -4.41,
+      "price": 3688.0,
+      "d1_pct": 1.35,
+      "w1_pct": -1.54,
+      "m1_pct": -4.56,
       "unit": "$/oz"
     },
     "silver": {
-      "price": 43.615,
-      "d1_pct": 5.4,
-      "w1_pct": -0.66,
-      "m1_pct": -7.77,
+      "price": 43.42,
+      "d1_pct": 4.93,
+      "w1_pct": -1.1,
+      "m1_pct": -8.18,
       "unit": "$/oz"
     },
     "wti": {
-      "price": 80.33,
-      "d1_pct": 2.54,
-      "w1_pct": -1.93,
-      "m1_pct": -6.6,
+      "price": 80.41,
+      "d1_pct": 2.64,
+      "w1_pct": -1.83,
+      "m1_pct": -6.51,
       "unit": "$/bbl"
     },
     "brent": {
-      "price": 86.87,
-      "d1_pct": 0.8,
-      "w1_pct": -3.67,
-      "m1_pct": -6.73,
+      "price": 86.88,
+      "d1_pct": 0.81,
+      "w1_pct": -3.66,
+      "m1_pct": -6.72,
       "unit": "$/bbl"
     },
     "natgas": {
-      "price": 3.71,
-      "d1_pct": -4.8,
-      "w1_pct": -6.64,
-      "m1_pct": 15.65,
+      "price": 3.678,
+      "d1_pct": -5.62,
+      "w1_pct": -7.45,
+      "m1_pct": 14.65,
       "unit": "$/MMBtu"
     },
     "copper": {
-      "price": 5.444,
-      "d1_pct": 4.24,
-      "w1_pct": -0.57,
-      "m1_pct": -8.9,
+      "price": 5.434,
+      "d1_pct": 4.05,
+      "w1_pct": -0.75,
+      "m1_pct": -9.07,
       "unit": "$/lb"
     },
     "wheat": {
@@ -101,70 +95,70 @@
   },
   "etfs": {
     "S&P 500": {
-      "price": 696.15,
-      "d1_pct": 1.1,
-      "w1_pct": -3.95,
-      "m1_pct": -5.92
+      "price": 706.27,
+      "d1_pct": 1.45,
+      "w1_pct": 0.39,
+      "m1_pct": -3.57
     },
     "Nasdaq 100": {
-      "price": 638.94,
-      "d1_pct": 1.98,
-      "w1_pct": -2.26,
-      "m1_pct": -3.45
+      "price": 652.5,
+      "d1_pct": 2.12,
+      "w1_pct": 3.15,
+      "m1_pct": -0.68
     },
     "Russell 2000": {
-      "price": 258.54,
-      "d1_pct": 0.77,
-      "w1_pct": -4.72,
-      "m1_pct": -4.89
+      "price": 261.05,
+      "d1_pct": 0.97,
+      "w1_pct": -0.77,
+      "m1_pct": -2.58
     },
     "EM Equities": {
-      "price": 55.85,
-      "d1_pct": 1.93,
-      "w1_pct": -4.01,
-      "m1_pct": -3.83
+      "price": 56.58,
+      "d1_pct": 1.31,
+      "w1_pct": 0.66,
+      "m1_pct": -1.54
     },
     "China Large Cap": {
-      "price": 30.23,
-      "d1_pct": -0.1,
-      "w1_pct": -1.59,
-      "m1_pct": -7.55
+      "price": 30.425,
+      "d1_pct": 0.65,
+      "w1_pct": 0.33,
+      "m1_pct": -5.71
     },
     "Japan Equities": {
-      "price": 85.42,
-      "d1_pct": 0.49,
-      "w1_pct": -4.83,
-      "m1_pct": -4.54
+      "price": 87.155,
+      "d1_pct": 2.03,
+      "w1_pct": 0.46,
+      "m1_pct": -1.33
     },
     "Brazil Equities": {
-      "price": 28.78,
-      "d1_pct": 0.24,
-      "w1_pct": -4.6,
-      "m1_pct": -3.8
+      "price": 29.025,
+      "d1_pct": 0.85,
+      "w1_pct": -0.53,
+      "m1_pct": -3.29
     },
     "Germany Equities": {
-      "price": 38.7,
-      "d1_pct": -0.36,
-      "w1_pct": -5.66,
-      "m1_pct": -8.55
+      "price": 38.835,
+      "d1_pct": 0.35,
+      "w1_pct": -1.86,
+      "m1_pct": -6.8
     },
     "UK Equities": {
-      "price": 44.24,
-      "d1_pct": -1.07,
-      "w1_pct": -6.83,
-      "m1_pct": -5.93
+      "price": 44.21,
+      "d1_pct": -0.07,
+      "w1_pct": -4.18,
+      "m1_pct": -4.71
     },
     "US Dollar Index": {
-      "price": 30.5,
-      "d1_pct": 0.79,
-      "w1_pct": 1.94,
-      "m1_pct": 3.18
+      "price": 30.425,
+      "d1_pct": -0.25,
+      "w1_pct": 0.51,
+      "m1_pct": 3.0
     },
     "Euro ETF": {
-      "price": 98.46,
-      "d1_pct": -0.9,
-      "w1_pct": -2.0,
-      "m1_pct": -2.89
+      "price": 98.785,
+      "d1_pct": 0.33,
+      "w1_pct": -0.43,
+      "m1_pct": -2.66
     },
     "Yen ETF": {
       "price": 56.49,
@@ -179,10 +173,10 @@
       "m1_pct": -3.08
     },
     "AUD ETF": {
-      "price": 63.29,
-      "d1_pct": -0.74,
-      "w1_pct": -3.2,
-      "m1_pct": -4.95
+      "price": 63.5932,
+      "d1_pct": 0.48,
+      "w1_pct": -1.19,
+      "m1_pct": -4.51
     },
     "CAD ETF": {
       "price": 67.61,
@@ -191,54 +185,54 @@
       "m1_pct": -1.03
     },
     "Gold ETF": {
-      "price": 335.09,
-      "d1_pct": -1.19,
-      "w1_pct": -5.0,
-      "m1_pct": -5.05
+      "price": 336.15,
+      "d1_pct": 0.32,
+      "w1_pct": -0.59,
+      "m1_pct": -4.63
     },
     "Oil ETF": {
-      "price": 132.34,
-      "d1_pct": 3.89,
-      "w1_pct": -3.56,
-      "m1_pct": -5.49
+      "price": 135.7996,
+      "d1_pct": 2.61,
+      "w1_pct": -0.39,
+      "m1_pct": -3.17
     },
     "Agriculture ETF": {
-      "price": 25.78,
-      "d1_pct": -0.69,
-      "w1_pct": -2.05,
-      "m1_pct": -2.31
+      "price": 25.945,
+      "d1_pct": 0.64,
+      "w1_pct": -1.27,
+      "m1_pct": -1.65
     },
     "Energy Sector": {
-      "price": 57.19,
-      "d1_pct": 0.4,
-      "w1_pct": -8.96,
-      "m1_pct": -10.21
+      "price": 57.9401,
+      "d1_pct": 1.31,
+      "w1_pct": -6.23,
+      "m1_pct": -8.55
     },
     "Financials Sector": {
-      "price": 53.17,
-      "d1_pct": 0.68,
-      "w1_pct": -5.39,
-      "m1_pct": -8.61
+      "price": 53.4,
+      "d1_pct": 0.43,
+      "w1_pct": -2.32,
+      "m1_pct": -6.43
     }
   },
   "fx": {
     "EURUSD": {
-      "price": 1.0695,
-      "d1_pct": -0.6,
-      "w1_pct": -1.81,
-      "m1_pct": -2.71
+      "price": 1.0705,
+      "d1_pct": -0.5,
+      "w1_pct": -1.71,
+      "m1_pct": -2.61
     },
     "GBPUSD": {
-      "price": 1.2743,
-      "d1_pct": -0.76,
-      "w1_pct": -2.35,
-      "m1_pct": -3.5
+      "price": 1.2735,
+      "d1_pct": -0.82,
+      "w1_pct": -2.41,
+      "m1_pct": -3.56
     },
     "USDJPY": {
-      "price": 161.399,
-      "d1_pct": -0.24,
-      "w1_pct": 0.19,
-      "m1_pct": 1.19
+      "price": 161.421,
+      "d1_pct": -0.23,
+      "w1_pct": 0.2,
+      "m1_pct": 1.2
     },
     "USDCHF": {
       "price": 0.8705,
@@ -247,34 +241,34 @@
       "m1_pct": 3.47
     },
     "AUDUSD": {
-      "price": 0.6425,
-      "d1_pct": -0.08,
-      "w1_pct": -2.66,
-      "m1_pct": -4.67
+      "price": 0.642,
+      "d1_pct": -0.16,
+      "w1_pct": -2.74,
+      "m1_pct": -4.74
     },
     "NZDUSD": {
-      "price": 0.5325,
-      "d1_pct": -0.68,
-      "w1_pct": -2.09,
-      "m1_pct": -3.16
+      "price": 0.5324,
+      "d1_pct": -0.69,
+      "w1_pct": -2.11,
+      "m1_pct": -3.17
     },
     "USDCAD": {
-      "price": 1.4454,
-      "d1_pct": 0.21,
-      "w1_pct": 1.15,
-      "m1_pct": 1.08
+      "price": 1.4459,
+      "d1_pct": 0.24,
+      "w1_pct": 1.18,
+      "m1_pct": 1.11
     },
     "USDSEK": {
-      "price": 10.5977,
-      "d1_pct": 0.58,
-      "w1_pct": 2.67,
-      "m1_pct": 4.65
+      "price": 10.5997,
+      "d1_pct": 0.6,
+      "w1_pct": 2.69,
+      "m1_pct": 4.67
     },
     "USDNOK": {
-      "price": 10.0646,
-      "d1_pct": -0.29,
-      "w1_pct": 2.49,
-      "m1_pct": 4.58
+      "price": 10.0733,
+      "d1_pct": -0.21,
+      "w1_pct": 2.57,
+      "m1_pct": 4.67
     },
     "USDCNY": {
       "price": 6.6953,
@@ -283,22 +277,22 @@
       "m1_pct": 0.44
     },
     "USDMXN": {
-      "price": 19.896,
-      "d1_pct": -0.08,
-      "w1_pct": 0.66,
-      "m1_pct": 8.04
+      "price": 19.9116,
+      "d1_pct": -0.01,
+      "w1_pct": 0.74,
+      "m1_pct": 8.13
     },
     "USDBRL": {
-      "price": 5.7367,
-      "d1_pct": -0.77,
-      "w1_pct": 1.06,
-      "m1_pct": -0.69
+      "price": 5.7427,
+      "d1_pct": -0.67,
+      "w1_pct": 1.16,
+      "m1_pct": -0.59
     },
     "USDZAR": {
-      "price": 17.7585,
-      "d1_pct": 0.76,
-      "w1_pct": 2.39,
-      "m1_pct": 5.02
+      "price": 17.7463,
+      "d1_pct": 0.69,
+      "w1_pct": 2.32,
+      "m1_pct": 4.95
     },
     "USDINR": {
       "price": 92.283,
@@ -307,40 +301,40 @@
       "m1_pct": -1.27
     },
     "USDKRW": {
-      "price": 1346.34,
-      "d1_pct": 0.41,
-      "w1_pct": 2.22,
-      "m1_pct": 1.0
+      "price": 1345.34,
+      "d1_pct": 0.33,
+      "w1_pct": 2.14,
+      "m1_pct": 0.92
     },
     "USDTRY": {
-      "price": 51.3012,
-      "d1_pct": 0.13,
+      "price": 51.3046,
+      "d1_pct": 0.14,
       "w1_pct": 0.59,
-      "m1_pct": 1.71
+      "m1_pct": 1.72
     },
     "USDPLN": {
-      "price": 4.1691,
-      "d1_pct": 0.65,
-      "w1_pct": 2.24,
-      "m1_pct": 4.18
+      "price": 4.1665,
+      "d1_pct": 0.58,
+      "w1_pct": 2.17,
+      "m1_pct": 4.11
     },
     "USDHUF": {
-      "price": 341.9,
-      "d1_pct": 0.04,
-      "w1_pct": 1.44,
-      "m1_pct": 2.62
+      "price": 342.003,
+      "d1_pct": 0.07,
+      "w1_pct": 1.47,
+      "m1_pct": 2.65
     },
     "USDCZK": {
-      "price": 22.888,
-      "d1_pct": 0.57,
-      "w1_pct": 2.01,
-      "m1_pct": 3.37
+      "price": 22.8914,
+      "d1_pct": 0.58,
+      "w1_pct": 2.03,
+      "m1_pct": 3.38
     },
     "USDSGD": {
-      "price": 1.3029,
+      "price": 1.303,
       "d1_pct": 0.22,
       "w1_pct": 0.89,
-      "m1_pct": 1.11
+      "m1_pct": 1.12
     },
     "USDIDR": {
       "price": 18324.0,
@@ -355,17 +349,17 @@
       "m1_pct": 0.82
     },
     "DXY": {
-      "price": 106.254,
-      "d1_pct": -0.34,
-      "w1_pct": 0.55,
-      "m1_pct": 2.67
+      "price": 106.334,
+      "d1_pct": -0.27,
+      "w1_pct": 0.63,
+      "m1_pct": 2.75
     }
   },
   "volatility": {
     "VIX (S&P 500 Vol)": {
-      "price": 22.25,
+      "price": 22.0,
       "prev_close": 23.77,
-      "change_pct": -6.39,
+      "change_pct": -7.45,
       "timestamp": "2026-12-17 00:00:00"
     },
     "VXN (Nasdaq Vol)": {
@@ -381,42 +375,42 @@
       "timestamp": "2026-12-16 00:00:00"
     },
     "VIX Short-Term ETF": {
-      "price": 21.49,
-      "prev_close": 22.32,
-      "change_pct": -3.72,
-      "timestamp": "2026-12-16 00:00:00"
+      "price": 20.75,
+      "prev_close": 21.49,
+      "change_pct": -3.44,
+      "timestamp": "2026-12-17 00:00:00"
     }
   },
   "bond_etfs": {
     "US 20Y+ Treasury": {
-      "price": 81.64,
-      "d1_pct": -0.84,
-      "w1_pct": 0.7,
-      "m1_pct": 3.26,
+      "price": 80.945,
+      "d1_pct": -0.85,
+      "w1_pct": -0.74,
+      "m1_pct": 2.16,
       "country": "US",
       "duration": "long"
     },
     "US 7-10Y Treasury": {
-      "price": 91.79,
-      "d1_pct": -0.41,
-      "w1_pct": 0.58,
-      "m1_pct": 2.06,
+      "price": 91.395,
+      "d1_pct": -0.43,
+      "w1_pct": -0.14,
+      "m1_pct": 1.43,
       "country": "US",
       "duration": "medium"
     },
     "US 1-3Y Treasury": {
-      "price": 81.5,
-      "d1_pct": 0.0,
-      "w1_pct": 0.27,
-      "m1_pct": 0.64,
+      "price": 81.405,
+      "d1_pct": -0.12,
+      "w1_pct": 0.1,
+      "m1_pct": 0.41,
       "country": "US",
       "duration": "short"
     },
     "UK Gilts": {
-      "price": 9.6075,
-      "d1_pct": -0.39,
-      "w1_pct": 0.5,
-      "m1_pct": 2.03,
+      "price": 9.6175,
+      "d1_pct": -0.29,
+      "w1_pct": 0.6,
+      "m1_pct": 2.13,
       "country": "UK",
       "duration": "mixed"
     },
@@ -429,27 +423,48 @@
       "duration": "mixed"
     },
     "US Total Treasury": {
-      "price": 22.28,
-      "d1_pct": -0.22,
-      "w1_pct": 0.41,
-      "m1_pct": 1.53,
+      "price": 22.195,
+      "d1_pct": -0.38,
+      "w1_pct": -0.11,
+      "m1_pct": 1.0,
       "country": "US",
       "duration": "mixed"
     }
   },
   "news": [
     {
+      "headline": "The soup aisle is getting a makeover thanks to America\u2019s unyielding quest for protein",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-soup-aisle-is-getting-a-makeover-thanks-to-americas-unyielding-quest-for-protein-0d2a4f1a?mod=mw_rss_topstories",
+      "datetime": 1797517860,
+      "category": "general"
+    },
+    {
+      "headline": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "datetime": 1797517800,
+      "category": "general"
+    },
+    {
+      "headline": "Missed RMDs cost Americans over $1 billion a year. Here\u2019s an easy fix.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
+      "datetime": 1797517620,
+      "category": "general"
+    },
+    {
+      "headline": "The two months that could shape Jensen Huang\u2019s future at Nvidia. Here\u2019s why Lutnick\u2019s testimony matters.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories",
+      "datetime": 1797516540,
+      "category": "general"
+    },
+    {
       "headline": "Lutnick defends his handling of Nvidia\u2019s advanced chips at Senate hearing, touting his \u2018much, much stronger\u2019 rules",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
       "datetime": 1797516180,
-      "category": "general"
-    },
-    {
-      "headline": "The soup aisle is getting a makeover thanks to America\u2019s unyielding quest for protein",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-soup-aisle-is-getting-a-makeover-thanks-to-americas-unyielding-quest-for-protein-0d2a4f1a?mod=mw_rss_topstories",
-      "datetime": 1797514980,
       "category": "general"
     },
     {
@@ -474,13 +489,6 @@
       "category": "general"
     },
     {
-      "headline": "The two months that could shape Jensen Huang\u2019s future at Nvidia. Here\u2019s why Lutnick\u2019s testimony matters.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories",
-      "datetime": 1797509700,
-      "category": "general"
-    },
-    {
       "headline": "Moderna\u2019s stock soars as cancer vaccine developed with Merck shows \u2018encouraging\u2019 results in bladder cancer",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
@@ -495,20 +503,6 @@
       "category": "general"
     },
     {
-      "headline": "Bond investors aren\u2019t getting paid enough for deficit risks and the AI debt market is \u2018shaky,\u2019 warns the founder of a $21 billion hedge fund",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories",
-      "datetime": 1797506760,
-      "category": "general"
-    },
-    {
-      "headline": "\u2018I can afford it\u2019: My brother asked me for $2,000 to buy his children Christmas gifts. Do I say yes?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "datetime": 1797502500,
-      "category": "general"
-    },
-    {
       "headline": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
@@ -519,7 +513,7 @@
       "headline": "Interest rates held at 4% in knife-edge vote but February rise possible",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "datetime": 1797509917,
+      "datetime": 1797517153,
       "category": "general"
     },
     {
@@ -530,17 +524,17 @@
       "category": "general"
     },
     {
-      "headline": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-      "datetime": 1797466693,
-      "category": "general"
-    },
-    {
       "headline": "TikTok fined \u20ac1.9bn and told to stop 'addictive features'",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
       "datetime": 1797516228,
+      "category": "general"
+    },
+    {
+      "headline": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "datetime": 1797466693,
       "category": "general"
     },
     {
