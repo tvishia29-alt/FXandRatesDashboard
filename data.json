@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T04:03:06.246180Z",
+  "generated_at": "2026-12-19T06:04:30.084318Z",
   "yields": {
     "US": {
       "y1m": null,
@@ -10,7 +10,7 @@
       "y3": null,
       "y5": 4.818,
       "y7": null,
-      "y10": null,
+      "y10": 4.979,
       "y20": null,
       "y30": 5.372
     },
@@ -27,6 +27,12 @@
         "change_pct": 0.27,
         "timestamp": "2026-12-18 00:00:00"
       },
+      "US_10Y": {
+        "price": 4.979,
+        "prev_close": 4.971,
+        "change_pct": 0.16,
+        "timestamp": "2026-12-18 00:00:00"
+      },
       "US_30Y": {
         "price": 5.372,
         "prev_close": 5.364,
@@ -37,31 +43,31 @@
   },
   "commodities": {
     "gold": {
-      "price": 3675.1001,
-      "d1_pct": -1.59,
-      "w1_pct": -1.83,
-      "m1_pct": -1.79,
+      "price": 3677.8999,
+      "d1_pct": -1.52,
+      "w1_pct": -1.76,
+      "m1_pct": -1.71,
       "unit": "$/oz"
     },
     "silver": {
-      "price": 43.105,
-      "d1_pct": -0.5,
-      "w1_pct": -0.43,
-      "m1_pct": -4.21,
+      "price": 42.746,
+      "d1_pct": -1.33,
+      "w1_pct": -1.26,
+      "m1_pct": -5.01,
       "unit": "$/oz"
     },
     "wti": {
-      "price": 81.05,
-      "d1_pct": -0.56,
-      "w1_pct": 4.99,
-      "m1_pct": -2.65,
+      "price": 81.25,
+      "d1_pct": -0.32,
+      "w1_pct": 5.25,
+      "m1_pct": -2.41,
       "unit": "$/bbl"
     },
     "brent": {
-      "price": 88.23,
-      "d1_pct": -1.59,
-      "w1_pct": 4.08,
-      "m1_pct": -4.05,
+      "price": 90.02,
+      "d1_pct": 0.4,
+      "w1_pct": 6.19,
+      "m1_pct": -2.1,
       "unit": "$/bbl"
     },
     "natgas": {
@@ -72,24 +78,24 @@
       "unit": "$/MMBtu"
     },
     "copper": {
-      "price": 5.4665,
-      "d1_pct": 1.02,
-      "w1_pct": 1.44,
-      "m1_pct": -3.41,
+      "price": 5.383,
+      "d1_pct": -0.53,
+      "w1_pct": -0.11,
+      "m1_pct": -4.89,
       "unit": "$/lb"
     },
     "wheat": {
-      "price": 551.75,
-      "d1_pct": -0.14,
-      "w1_pct": 3.18,
-      "m1_pct": -3.2,
+      "price": 550.5,
+      "d1_pct": -0.36,
+      "w1_pct": 2.95,
+      "m1_pct": -3.42,
       "unit": "\u00a2/bu"
     },
     "corn": {
-      "price": 442.0,
-      "d1_pct": 0.11,
-      "w1_pct": 3.45,
-      "m1_pct": 1.49,
+      "price": 441.25,
+      "d1_pct": -0.06,
+      "w1_pct": 3.28,
+      "m1_pct": 1.32,
       "unit": "\u00a2/bu"
     }
   },
@@ -217,16 +223,16 @@
   },
   "fx": {
     "EURUSD": {
-      "price": 1.0731,
-      "d1_pct": 0.55,
-      "w1_pct": -0.29,
-      "m1_pct": -2.2
+      "price": 1.0669,
+      "d1_pct": -0.58,
+      "w1_pct": -1.08,
+      "m1_pct": -2.74
     },
     "GBPUSD": {
-      "price": 1.2792,
-      "d1_pct": 0.25,
-      "w1_pct": -0.89,
-      "m1_pct": -2.7
+      "price": 1.2772,
+      "d1_pct": -0.16,
+      "w1_pct": -1.12,
+      "m1_pct": -2.4
     },
     "USDJPY": {
       "price": 161.496,
@@ -253,9 +259,9 @@
       "m1_pct": -2.42
     },
     "USDCAD": {
-      "price": 1.4422,
+      "price": 1.4423,
       "d1_pct": -0.11,
-      "w1_pct": 0.29,
+      "w1_pct": 0.3,
       "m1_pct": 0.55
     },
     "USDSEK": {
@@ -289,10 +295,10 @@
       "m1_pct": -4.3
     },
     "USDZAR": {
-      "price": 17.7548,
-      "d1_pct": 0.52,
-      "w1_pct": 1.72,
-      "m1_pct": 1.49
+      "price": 17.7238,
+      "d1_pct": 0.35,
+      "w1_pct": 1.54,
+      "m1_pct": 1.31
     },
     "USDINR": {
       "price": 92.31,
@@ -349,10 +355,10 @@
       "m1_pct": 0.73
     },
     "DXY": {
-      "price": 106.441,
-      "d1_pct": 0.37,
-      "w1_pct": 0.88,
-      "m1_pct": 2.49
+      "price": 106.29,
+      "d1_pct": 0.23,
+      "w1_pct": 0.74,
+      "m1_pct": 2.34
     }
   },
   "volatility": {
@@ -369,7 +375,7 @@
       "timestamp": "2026-12-18 00:00:00"
     },
     "MOVE (Bond Vol)": {
-      "price": 87.0404,
+      "price": 87.04,
       "prev_close": 87.84,
       "change_pct": -0.91,
       "timestamp": "2026-12-18 00:00:00"
