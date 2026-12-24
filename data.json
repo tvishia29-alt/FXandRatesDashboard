@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-24T13:09:44.353435Z",
+  "generated_at": "2026-12-24T13:35:24.897363Z",
   "yields": {
     "US": {
       "y1m": null,
-      "y3m": 4.335,
+      "y3m": 4.327,
       "y6m": null,
       "y1": null,
-      "y2": 4.527,
+      "y2": 4.523,
       "y3": null,
-      "y5": 4.869,
+      "y5": 4.871,
       "y7": null,
       "y10": 5.028,
       "y20": null,
@@ -16,72 +16,72 @@
     },
     "US_yf": {
       "US_3M": {
-        "price": 4.335,
-        "prev_close": 4.33,
-        "change_pct": 0.12,
-        "timestamp": "2026-12-23 00:00:00"
+        "price": 4.327,
+        "prev_close": 4.335,
+        "change_pct": -0.18,
+        "timestamp": "2026-12-24 00:00:00"
       },
       "US_5Y": {
-        "price": 4.869,
-        "prev_close": 4.853,
-        "change_pct": 0.33,
-        "timestamp": "2026-12-23 00:00:00"
+        "price": 4.871,
+        "prev_close": 4.869,
+        "change_pct": 0.04,
+        "timestamp": "2026-12-24 00:00:00"
       },
       "US_10Y": {
         "price": 5.028,
-        "prev_close": 5.011,
-        "change_pct": 0.34,
-        "timestamp": "2026-12-23 00:00:00"
+        "prev_close": 5.028,
+        "change_pct": 0.0,
+        "timestamp": "2026-12-24 00:00:00"
       },
       "US_30Y": {
         "price": 5.426,
-        "prev_close": 5.41,
-        "change_pct": 0.3,
-        "timestamp": "2026-12-23 00:00:00"
+        "prev_close": 5.426,
+        "change_pct": 0.0,
+        "timestamp": "2026-12-24 00:00:00"
       }
     }
   },
   "commodities": {
     "gold": {
-      "price": 3653.1001,
-      "d1_pct": 0.95,
-      "w1_pct": -2.18,
-      "m1_pct": 2.56,
+      "price": 3653.8999,
+      "d1_pct": 0.98,
+      "w1_pct": -2.16,
+      "m1_pct": 2.58,
       "unit": "$/oz"
     },
     "silver": {
-      "price": 42.62,
-      "d1_pct": 2.8,
-      "w1_pct": -1.62,
-      "m1_pct": 4.56,
+      "price": 42.755,
+      "d1_pct": 3.12,
+      "w1_pct": -1.31,
+      "m1_pct": 4.89,
       "unit": "$/oz"
     },
     "wti": {
-      "price": 80.89,
-      "d1_pct": -0.49,
-      "w1_pct": -0.76,
-      "m1_pct": -1.41,
+      "price": 80.61,
+      "d1_pct": -0.84,
+      "w1_pct": -1.1,
+      "m1_pct": -1.76,
       "unit": "$/bbl"
     },
     "brent": {
-      "price": 88.1,
-      "d1_pct": -2.81,
-      "w1_pct": -1.74,
-      "m1_pct": -3.61,
+      "price": 87.74,
+      "d1_pct": -3.21,
+      "w1_pct": -2.14,
+      "m1_pct": -4.0,
       "unit": "$/bbl"
     },
     "natgas": {
-      "price": 3.115,
-      "d1_pct": -12.08,
-      "w1_pct": -13.64,
-      "m1_pct": -6.26,
+      "price": 3.098,
+      "d1_pct": -12.56,
+      "w1_pct": -14.11,
+      "m1_pct": -6.77,
       "unit": "$/MMBtu"
     },
     "copper": {
-      "price": 5.5065,
-      "d1_pct": 1.76,
-      "w1_pct": 1.76,
-      "m1_pct": 2.69,
+      "price": 5.5285,
+      "d1_pct": 2.17,
+      "w1_pct": 2.16,
+      "m1_pct": 3.1,
       "unit": "$/lb"
     },
     "wheat": {
@@ -92,10 +92,10 @@
       "unit": "\u00a2/bu"
     },
     "corn": {
-      "price": 446.25,
-      "d1_pct": -0.17,
-      "w1_pct": 1.08,
-      "m1_pct": 2.82,
+      "price": 446.0,
+      "d1_pct": -0.22,
+      "w1_pct": 1.02,
+      "m1_pct": 2.76,
       "unit": "\u00a2/bu"
     }
   },
@@ -223,58 +223,58 @@
   },
   "fx": {
     "EURUSD": {
-      "price": 1.0699,
-      "d1_pct": -0.04,
-      "w1_pct": 0.25,
-      "m1_pct": -2.41
+      "price": 1.0701,
+      "d1_pct": -0.02,
+      "w1_pct": 0.27,
+      "m1_pct": -2.38
     },
     "GBPUSD": {
-      "price": 1.2773,
-      "d1_pct": -0.19,
-      "w1_pct": 0.1,
-      "m1_pct": -2.58
+      "price": 1.2784,
+      "d1_pct": -0.11,
+      "w1_pct": 0.19,
+      "m1_pct": -2.5
     },
     "USDJPY": {
-      "price": 161.948,
-      "d1_pct": 0.21,
-      "w1_pct": -0.12,
-      "m1_pct": 1.69
+      "price": 161.967,
+      "d1_pct": 0.22,
+      "w1_pct": -0.11,
+      "m1_pct": 1.7
     },
     "USDCHF": {
-      "price": 0.8647,
-      "d1_pct": -0.02,
-      "w1_pct": -0.91,
-      "m1_pct": 3.46
+      "price": 0.8641,
+      "d1_pct": -0.09,
+      "w1_pct": -0.98,
+      "m1_pct": 3.39
     },
     "AUDUSD": {
-      "price": 0.6518,
-      "d1_pct": 0.19,
-      "w1_pct": 1.96,
-      "m1_pct": -1.75
+      "price": 0.6521,
+      "d1_pct": 0.24,
+      "w1_pct": 2.02,
+      "m1_pct": -1.7
     },
     "NZDUSD": {
-      "price": 0.5389,
-      "d1_pct": -0.03,
-      "w1_pct": 1.37,
-      "m1_pct": -1.62
+      "price": 0.5392,
+      "d1_pct": 0.04,
+      "w1_pct": 1.43,
+      "m1_pct": -1.56
     },
     "USDCAD": {
-      "price": 1.4363,
-      "d1_pct": 0.14,
-      "w1_pct": -0.81,
-      "m1_pct": 0.63
+      "price": 1.4354,
+      "d1_pct": 0.08,
+      "w1_pct": -0.88,
+      "m1_pct": 0.57
     },
     "USDSEK": {
-      "price": 10.5063,
-      "d1_pct": -0.01,
-      "w1_pct": -1.35,
-      "m1_pct": 2.56
+      "price": 10.5011,
+      "d1_pct": -0.06,
+      "w1_pct": -1.4,
+      "m1_pct": 2.51
     },
     "USDNOK": {
-      "price": 9.9687,
-      "d1_pct": 0.44,
-      "w1_pct": -1.72,
-      "m1_pct": 1.72
+      "price": 9.9577,
+      "d1_pct": 0.33,
+      "w1_pct": -1.83,
+      "m1_pct": 1.61
     },
     "USDCNY": {
       "price": 6.6684,
@@ -283,10 +283,10 @@
       "m1_pct": 0.07
     },
     "USDMXN": {
-      "price": 19.928,
-      "d1_pct": -0.08,
-      "w1_pct": -0.29,
-      "m1_pct": 2.48
+      "price": 19.933,
+      "d1_pct": -0.05,
+      "w1_pct": -0.26,
+      "m1_pct": 2.51
     },
     "USDBRL": {
       "price": 5.6474,
@@ -295,52 +295,52 @@
       "m1_pct": -4.35
     },
     "USDZAR": {
-      "price": 17.7476,
-      "d1_pct": -0.25,
-      "w1_pct": 0.24,
-      "m1_pct": 1.18
+      "price": 17.7385,
+      "d1_pct": -0.3,
+      "w1_pct": 0.19,
+      "m1_pct": 1.13
     },
     "USDINR": {
-      "price": 92.92,
-      "d1_pct": 0.19,
-      "w1_pct": 0.9,
-      "m1_pct": 0.12
+      "price": 92.827,
+      "d1_pct": 0.08,
+      "w1_pct": 0.79,
+      "m1_pct": 0.02
     },
     "USDKRW": {
-      "price": 1334.48,
-      "d1_pct": -0.14,
-      "w1_pct": -1.38,
-      "m1_pct": -0.61
+      "price": 1333.77,
+      "d1_pct": -0.19,
+      "w1_pct": -1.44,
+      "m1_pct": -0.66
     },
     "USDTRY": {
-      "price": 51.6243,
+      "price": 51.6231,
       "d1_pct": 0.27,
       "w1_pct": 0.72,
       "m1_pct": 1.89
     },
     "USDPLN": {
-      "price": 4.1357,
+      "price": 4.1356,
       "d1_pct": -0.25,
-      "w1_pct": -1.11,
+      "w1_pct": -1.12,
       "m1_pct": 1.67
     },
     "USDHUF": {
-      "price": 341.67,
+      "price": 341.686,
       "d1_pct": -0.29,
       "w1_pct": -0.5,
       "m1_pct": 1.5
     },
     "USDCZK": {
-      "price": 22.895,
-      "d1_pct": 0.31,
-      "w1_pct": -0.24,
-      "m1_pct": 2.83
+      "price": 22.8876,
+      "d1_pct": 0.27,
+      "w1_pct": -0.27,
+      "m1_pct": 2.79
     },
     "USDSGD": {
-      "price": 1.299,
+      "price": 1.2989,
       "d1_pct": -0.12,
-      "w1_pct": -0.37,
-      "m1_pct": 0.75
+      "w1_pct": -0.38,
+      "m1_pct": 0.74
     },
     "USDIDR": {
       "price": 18425.0,
@@ -355,17 +355,17 @@
       "m1_pct": -0.04
     },
     "DXY": {
-      "price": 106.228,
-      "d1_pct": -0.13,
-      "w1_pct": 0.17,
-      "m1_pct": 2.33
+      "price": 106.201,
+      "d1_pct": -0.16,
+      "w1_pct": 0.14,
+      "m1_pct": 2.3
     }
   },
   "volatility": {
     "VIX (S&P 500 Vol)": {
-      "price": 15.62,
+      "price": 15.57,
       "prev_close": 15.68,
-      "change_pct": -0.38,
+      "change_pct": -0.7,
       "timestamp": "2026-12-24 00:00:00"
     },
     "VXN (Nasdaq Vol)": {
@@ -439,6 +439,27 @@
   },
   "news": [
     {
+      "headline": "Is it fair to ask a family member for a loan right before Christmas?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "datetime": 1798118100,
+      "category": "general"
+    },
+    {
+      "headline": "The stock market hasn\u2019t bottomed yet. Here\u2019s why I\u2019m buying anyway.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+      "datetime": 1798118100,
+      "category": "general"
+    },
+    {
+      "headline": "I\u2019m the Secret Santa for an unpopular coworker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People?\u2019",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+      "datetime": 1798118100,
+      "category": "general"
+    },
+    {
       "headline": "AI is getting smarter than people, Sam Altman warns \u2014\u00a0as he pitches new federal guardrails",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
@@ -446,7 +467,7 @@
       "category": "general"
     },
     {
-      "headline": "How Nvidia tumbled from its perch as America\u2019s most valuable company \u2014 in one chart",
+      "headline": "How Nvidia tumbled from its perch as the world\u2019s most valuable company \u2014 in one chart",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
       "datetime": 1798116900,
@@ -485,27 +506,6 @@
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
       "datetime": 1798113900,
-      "category": "general"
-    },
-    {
-      "headline": "A record $64 billion flowed into derivative-income ETFs this year. Now investors are getting a reality check.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/a-record-64-billion-flowed-into-derivative-income-etfs-this-year-now-investors-are-getting-a-reality-check-8923e604?mod=mw_rss_topstories",
-      "datetime": 1798113600,
-      "category": "general"
-    },
-    {
-      "headline": "Davidoff maker warms to fifth offer from Marlboro owner and partner. Here\u2019s what changed their minds.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/davidoff-maker-warms-to-fifth-offer-from-marlboro-owner-and-partner-heres-what-changed-their-minds-4d42a5ed?mod=mw_rss_topstories",
-      "datetime": 1798112520,
-      "category": "general"
-    },
-    {
-      "headline": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-      "datetime": 1798111800,
       "category": "general"
     },
     {
