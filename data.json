@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:05:31.366277Z",
+  "generated_at": "2026-12-25T22:04:30.264728Z",
   "yields": {
     "US": {
       "y1m": null,
@@ -10,7 +10,7 @@
       "y3": null,
       "y5": 4.862,
       "y7": null,
-      "y10": 5.028,
+      "y10": null,
       "y20": null,
       "y30": 5.432
     },
@@ -25,12 +25,6 @@
         "price": 4.862,
         "prev_close": 4.869,
         "change_pct": -0.14,
-        "timestamp": "2026-12-24 00:00:00"
-      },
-      "US_10Y": {
-        "price": 5.028,
-        "prev_close": 5.028,
-        "change_pct": 0.0,
         "timestamp": "2026-12-24 00:00:00"
       },
       "US_30Y": {
@@ -223,16 +217,16 @@
   },
   "fx": {
     "EURUSD": {
-      "price": 1.0716,
-      "d1_pct": 0.39,
-      "w1_pct": -0.14,
-      "m1_pct": -2.32
+      "price": 1.0704,
+      "d1_pct": 0.28,
+      "w1_pct": -0.25,
+      "m1_pct": -2.42
     },
     "GBPUSD": {
-      "price": 1.2792,
-      "d1_pct": 0.32,
-      "w1_pct": -0.01,
-      "m1_pct": -2.45
+      "price": 1.2796,
+      "d1_pct": 0.36,
+      "w1_pct": 0.03,
+      "m1_pct": -2.41
     },
     "USDJPY": {
       "price": 161.8,
@@ -289,10 +283,10 @@
       "m1_pct": 1.26
     },
     "USDBRL": {
-      "price": 5.6474,
-      "d1_pct": 0.04,
-      "w1_pct": -0.29,
-      "m1_pct": -3.0
+      "price": 5.6436,
+      "d1_pct": -0.03,
+      "w1_pct": -0.36,
+      "m1_pct": -3.06
     },
     "USDZAR": {
       "price": 17.7337,
@@ -307,13 +301,13 @@
       "m1_pct": 0.75
     },
     "USDKRW": {
-      "price": 1332.86,
-      "d1_pct": -0.25,
-      "w1_pct": -0.44,
-      "m1_pct": -0.75
+      "price": 1332.78,
+      "d1_pct": -0.26,
+      "w1_pct": -0.45,
+      "m1_pct": -0.76
     },
     "USDTRY": {
-      "price": 51.6097,
+      "price": 51.6098,
       "d1_pct": -0.01,
       "w1_pct": 0.4,
       "m1_pct": 1.84
@@ -337,10 +331,10 @@
       "m1_pct": 2.58
     },
     "USDSGD": {
-      "price": 1.2985,
-      "d1_pct": -0.2,
-      "w1_pct": -0.18,
-      "m1_pct": 0.66
+      "price": 1.2987,
+      "d1_pct": -0.19,
+      "w1_pct": -0.16,
+      "m1_pct": 0.67
     },
     "USDIDR": {
       "price": 18425.0,
@@ -439,6 +433,20 @@
   },
   "news": [
     {
+      "headline": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "datetime": 1798230600,
+      "category": "general"
+    },
+    {
+      "headline": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "datetime": 1798229520,
+      "category": "general"
+    },
+    {
       "headline": "I\u2019m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People\u2019?",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
@@ -495,17 +503,10 @@
       "category": "general"
     },
     {
-      "headline": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "datetime": 1798140600,
-      "category": "general"
-    },
-    {
-      "headline": "SpaceX stands to be the biggest contributor to the AI buildout \u2014\u00a0and these stocks could benefit",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-      "datetime": 1798139280,
+      "headline": "China warns of global economic chaos over US chip law",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "datetime": 1798207280,
       "category": "general"
     },
     {
@@ -537,13 +538,6 @@
       "category": "general"
     },
     {
-      "headline": "Giant airship company goes into administration",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-      "datetime": 1798119268,
-      "category": "general"
-    },
-    {
       "headline": "Pet owners given more information on vet costs as reforms kick in",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
@@ -558,6 +552,13 @@
       "category": "general"
     },
     {
+      "headline": "Giant airship company goes into administration",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+      "datetime": 1798119268,
+      "category": "general"
+    },
+    {
       "headline": "Festive 1p supermarket veg sale causes farmer fury",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
@@ -569,13 +570,6 @@
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
       "datetime": 1798019821,
-      "category": "general"
-    },
-    {
-      "headline": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "datetime": 1798029377,
       "category": "general"
     }
   ],
