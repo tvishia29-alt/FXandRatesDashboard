@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-28T14:35:13.768096Z",
+  "generated_at": "2026-12-28T15:09:56.642776Z",
   "yields": {
     "US": {
       "y1m": null,
       "y3m": 4.33,
       "y6m": null,
       "y1": null,
-      "y2": 4.519,
+      "y2": 4.522,
       "y3": null,
-      "y5": 4.855,
+      "y5": 4.862,
       "y7": null,
-      "y10": 5.019,
+      "y10": 5.032,
       "y20": null,
-      "y30": 5.432
+      "y30": 5.439
     },
     "US_yf": {
       "US_3M": {
@@ -22,259 +22,259 @@
         "timestamp": "2026-12-28 00:00:00"
       },
       "US_5Y": {
-        "price": 4.855,
+        "price": 4.862,
         "prev_close": 4.862,
-        "change_pct": -0.14,
+        "change_pct": 0.0,
         "timestamp": "2026-12-28 00:00:00"
       },
       "US_10Y": {
-        "price": 5.019,
+        "price": 5.032,
         "prev_close": 5.028,
-        "change_pct": -0.18,
+        "change_pct": 0.08,
         "timestamp": "2026-12-28 00:00:00"
       },
       "US_30Y": {
-        "price": 5.432,
+        "price": 5.439,
         "prev_close": 5.432,
-        "change_pct": 0.0,
+        "change_pct": 0.13,
         "timestamp": "2026-12-28 00:00:00"
       }
     }
   },
   "commodities": {
     "gold": {
-      "price": 3607.2,
-      "d1_pct": -1.08,
-      "w1_pct": -1.92,
-      "m1_pct": 2.02,
+      "price": 3601.1001,
+      "d1_pct": -1.25,
+      "w1_pct": -2.09,
+      "m1_pct": 1.85,
       "unit": "$/oz"
     },
     "silver": {
-      "price": 42.075,
-      "d1_pct": -0.82,
-      "w1_pct": -1.57,
-      "m1_pct": 5.05,
+      "price": 41.925,
+      "d1_pct": -1.18,
+      "w1_pct": -1.92,
+      "m1_pct": 4.68,
       "unit": "$/oz"
     },
     "wti": {
-      "price": 80.74,
-      "d1_pct": -0.23,
-      "w1_pct": -0.63,
-      "m1_pct": -3.51,
+      "price": 80.39,
+      "d1_pct": -0.67,
+      "w1_pct": -1.06,
+      "m1_pct": -3.93,
       "unit": "$/bbl"
     },
     "brent": {
-      "price": 88.36,
-      "d1_pct": -2.69,
-      "w1_pct": -1.84,
-      "m1_pct": -6.61,
+      "price": 88.17,
+      "d1_pct": -2.9,
+      "w1_pct": -2.06,
+      "m1_pct": -6.81,
       "unit": "$/bbl"
     },
     "natgas": {
-      "price": 2.817,
-      "d1_pct": -18.21,
-      "w1_pct": -21.11,
-      "m1_pct": -13.83,
+      "price": 2.783,
+      "d1_pct": -19.19,
+      "w1_pct": -22.07,
+      "m1_pct": -14.87,
       "unit": "$/MMBtu"
     },
     "copper": {
-      "price": 5.4535,
-      "d1_pct": -0.03,
-      "w1_pct": 1.31,
-      "m1_pct": 2.27,
+      "price": 5.447,
+      "d1_pct": -0.15,
+      "w1_pct": 1.19,
+      "m1_pct": 2.15,
       "unit": "$/lb"
     },
     "wheat": {
-      "price": 543.5,
-      "d1_pct": -1.23,
-      "w1_pct": -1.27,
-      "m1_pct": -3.89,
+      "price": 542.75,
+      "d1_pct": -1.36,
+      "w1_pct": -1.41,
+      "m1_pct": -4.02,
       "unit": "\u00a2/bu"
     },
     "corn": {
-      "price": 440.25,
-      "d1_pct": -1.23,
-      "w1_pct": -0.23,
-      "m1_pct": 0.11,
+      "price": 437.5,
+      "d1_pct": -1.85,
+      "w1_pct": -0.85,
+      "m1_pct": -0.51,
       "unit": "\u00a2/bu"
     }
   },
   "etfs": {
     "S&P 500": {
-      "price": 736.3,
-      "d1_pct": -0.53,
+      "price": 736.24,
+      "d1_pct": -0.54,
       "w1_pct": 1.22,
-      "m1_pct": 3.07
+      "m1_pct": 3.06
     },
     "Nasdaq 100": {
-      "price": 674.915,
-      "d1_pct": -0.87,
-      "w1_pct": -0.27,
-      "m1_pct": 6.65
+      "price": 675.34,
+      "d1_pct": -0.81,
+      "w1_pct": -0.2,
+      "m1_pct": 6.72
     },
     "Russell 2000": {
-      "price": 267.905,
-      "d1_pct": -0.06,
-      "w1_pct": 0.41,
-      "m1_pct": 0.05
+      "price": 267.615,
+      "d1_pct": -0.17,
+      "w1_pct": 0.3,
+      "m1_pct": -0.06
     },
     "EM Equities": {
-      "price": 56.285,
-      "d1_pct": -1.44,
-      "w1_pct": -1.34,
-      "m1_pct": 1.2
+      "price": 56.385,
+      "d1_pct": -1.27,
+      "w1_pct": -1.17,
+      "m1_pct": 1.38
     },
     "China Large Cap": {
-      "price": 31.255,
-      "d1_pct": -1.62,
-      "w1_pct": 2.14,
-      "m1_pct": 1.75
+      "price": 31.22,
+      "d1_pct": -1.73,
+      "w1_pct": 2.03,
+      "m1_pct": 1.64
     },
     "Japan Equities": {
-      "price": 88.97,
-      "d1_pct": -1.0,
-      "w1_pct": 0.38,
-      "m1_pct": 2.39
+      "price": 89.07,
+      "d1_pct": -0.89,
+      "w1_pct": 0.5,
+      "m1_pct": 2.5
     },
     "Brazil Equities": {
-      "price": 30.06,
-      "d1_pct": -0.86,
-      "w1_pct": 1.28,
-      "m1_pct": 3.01
+      "price": 30.01,
+      "d1_pct": -1.02,
+      "w1_pct": 1.11,
+      "m1_pct": 2.84
     },
     "Germany Equities": {
-      "price": 40.8,
-      "d1_pct": -1.07,
-      "w1_pct": 3.66,
-      "m1_pct": 1.8
+      "price": 40.79,
+      "d1_pct": -1.09,
+      "w1_pct": 3.63,
+      "m1_pct": 1.77
     },
     "UK Equities": {
-      "price": 46.41,
-      "d1_pct": -0.26,
-      "w1_pct": 3.36,
-      "m1_pct": 1.81
+      "price": 46.47,
+      "d1_pct": -0.13,
+      "w1_pct": 3.5,
+      "m1_pct": 1.94
     },
     "US Dollar Index": {
-      "price": 29.775,
-      "d1_pct": 0.32,
-      "w1_pct": -2.35,
-      "m1_pct": 0.59
+      "price": 29.79,
+      "d1_pct": 0.37,
+      "w1_pct": -2.3,
+      "m1_pct": 0.64
     },
     "Euro ETF": {
-      "price": 98.87,
-      "d1_pct": 0.37,
-      "w1_pct": -0.13,
-      "m1_pct": -2.27
+      "price": 98.58,
+      "d1_pct": -0.29,
+      "w1_pct": 0.14,
+      "m1_pct": -2.67
     },
     "Yen ETF": {
-      "price": 56.345,
-      "d1_pct": -0.43,
-      "w1_pct": -0.45,
-      "m1_pct": -2.09
+      "price": 56.3201,
+      "d1_pct": -0.48,
+      "w1_pct": -0.49,
+      "m1_pct": -2.14
     },
     "GBP ETF": {
-      "price": 123.17,
-      "d1_pct": 0.42,
-      "w1_pct": 0.14,
-      "m1_pct": -2.22
+      "price": 122.92,
+      "d1_pct": -0.2,
+      "w1_pct": 0.13,
+      "m1_pct": -2.41
     },
     "AUD ETF": {
-      "price": 64.57,
-      "d1_pct": 0.16,
-      "w1_pct": 1.03,
-      "m1_pct": -1.7
+      "price": 64.5662,
+      "d1_pct": -0.01,
+      "w1_pct": 0.87,
+      "m1_pct": -1.54
     },
     "CAD ETF": {
-      "price": 68.1,
-      "d1_pct": 0.18,
-      "w1_pct": 0.59,
-      "m1_pct": -0.49
+      "price": 68.115,
+      "d1_pct": 0.02,
+      "w1_pct": 0.52,
+      "m1_pct": -0.88
     },
     "Gold ETF": {
-      "price": 328.55,
-      "d1_pct": -1.17,
-      "w1_pct": -1.63,
-      "m1_pct": 0.34
+      "price": 328.83,
+      "d1_pct": -1.09,
+      "w1_pct": -1.54,
+      "m1_pct": 0.42
     },
     "Oil ETF": {
-      "price": 136.275,
-      "d1_pct": 0.19,
-      "w1_pct": -0.25,
-      "m1_pct": -2.58
+      "price": 134.9418,
+      "d1_pct": -0.79,
+      "w1_pct": -1.23,
+      "m1_pct": -3.54
     },
     "Agriculture ETF": {
-      "price": 25.535,
-      "d1_pct": -0.99,
-      "w1_pct": -2.69,
-      "m1_pct": -3.06
+      "price": 25.475,
+      "d1_pct": -1.22,
+      "w1_pct": -2.92,
+      "m1_pct": -3.28
     },
     "Energy Sector": {
-      "price": 62.39,
-      "d1_pct": 0.5,
-      "w1_pct": 4.59,
-      "m1_pct": 3.13
+      "price": 62.285,
+      "d1_pct": 0.33,
+      "w1_pct": 4.41,
+      "m1_pct": 2.96
     },
     "Financials Sector": {
-      "price": 56.0311,
-      "d1_pct": -0.12,
-      "w1_pct": 2.44,
-      "m1_pct": -0.46
+      "price": 55.9601,
+      "d1_pct": -0.25,
+      "w1_pct": 2.31,
+      "m1_pct": -0.59
     }
   },
   "fx": {
     "EURUSD": {
-      "price": 1.0678,
-      "d1_pct": 0.03,
-      "w1_pct": -0.49,
-      "m1_pct": -2.66
+      "price": 1.0672,
+      "d1_pct": -0.02,
+      "w1_pct": -0.54,
+      "m1_pct": -2.71
     },
     "GBPUSD": {
-      "price": 1.2777,
-      "d1_pct": 0.21,
-      "w1_pct": -0.12,
-      "m1_pct": -2.56
+      "price": 1.2775,
+      "d1_pct": 0.19,
+      "w1_pct": -0.14,
+      "m1_pct": -2.58
     },
     "USDJPY": {
-      "price": 162.577,
-      "d1_pct": 0.47,
-      "w1_pct": 0.67,
-      "m1_pct": 2.11
+      "price": 162.596,
+      "d1_pct": 0.49,
+      "w1_pct": 0.68,
+      "m1_pct": 2.12
     },
     "USDCHF": {
-      "price": 0.8649,
-      "d1_pct": -0.06,
-      "w1_pct": -0.22,
-      "m1_pct": 4.05
+      "price": 0.8643,
+      "d1_pct": -0.13,
+      "w1_pct": -0.29,
+      "m1_pct": 3.98
     },
     "AUDUSD": {
-      "price": 0.65,
-      "d1_pct": -0.04,
-      "w1_pct": 0.84,
-      "m1_pct": -1.93
+      "price": 0.6508,
+      "d1_pct": 0.08,
+      "w1_pct": 0.97,
+      "m1_pct": -1.8
     },
     "NZDUSD": {
-      "price": 0.5378,
-      "d1_pct": 0.02,
-      "w1_pct": 0.58,
-      "m1_pct": -1.95
+      "price": 0.5379,
+      "d1_pct": 0.03,
+      "w1_pct": 0.59,
+      "m1_pct": -1.94
     },
     "USDCAD": {
-      "price": 1.4353,
-      "d1_pct": -0.09,
-      "w1_pct": -0.59,
-      "m1_pct": 0.97
+      "price": 1.4351,
+      "d1_pct": -0.11,
+      "w1_pct": -0.61,
+      "m1_pct": 0.95
     },
     "USDSEK": {
-      "price": 10.511,
-      "d1_pct": 0.01,
-      "w1_pct": -0.3,
-      "m1_pct": 2.71
+      "price": 10.5132,
+      "d1_pct": 0.03,
+      "w1_pct": -0.28,
+      "m1_pct": 2.73
     },
     "USDNOK": {
-      "price": 9.9526,
-      "d1_pct": 0.08,
-      "w1_pct": -0.62,
-      "m1_pct": 1.78
+      "price": 9.9504,
+      "d1_pct": 0.06,
+      "w1_pct": -0.64,
+      "m1_pct": 1.76
     },
     "USDCNY": {
       "price": 6.6705,
@@ -283,22 +283,22 @@
       "m1_pct": 0.1
     },
     "USDMXN": {
-      "price": 19.866,
-      "d1_pct": -0.23,
-      "w1_pct": -0.29,
-      "m1_pct": 1.38
+      "price": 19.906,
+      "d1_pct": -0.03,
+      "w1_pct": -0.09,
+      "m1_pct": 1.58
     },
     "USDBRL": {
-      "price": 5.6725,
-      "d1_pct": 0.48,
-      "w1_pct": 0.15,
-      "m1_pct": -2.57
+      "price": 5.6751,
+      "d1_pct": 0.53,
+      "w1_pct": 0.2,
+      "m1_pct": -2.52
     },
     "USDZAR": {
-      "price": 17.8306,
-      "d1_pct": 0.28,
-      "w1_pct": 0.95,
-      "m1_pct": 1.63
+      "price": 17.8517,
+      "d1_pct": 0.4,
+      "w1_pct": 1.07,
+      "m1_pct": 1.75
     },
     "USDINR": {
       "price": 93.48,
@@ -307,40 +307,40 @@
       "m1_pct": 1.35
     },
     "USDKRW": {
-      "price": 1339.04,
-      "d1_pct": 0.21,
-      "w1_pct": 0.02,
-      "m1_pct": -0.29
+      "price": 1338.54,
+      "d1_pct": 0.17,
+      "w1_pct": -0.02,
+      "m1_pct": -0.33
     },
     "USDTRY": {
-      "price": 51.647,
-      "d1_pct": 0.06,
-      "w1_pct": 0.47,
-      "m1_pct": 1.92
+      "price": 51.6442,
+      "d1_pct": 0.05,
+      "w1_pct": 0.46,
+      "m1_pct": 1.91
     },
     "USDPLN": {
-      "price": 4.1572,
-      "d1_pct": 0.23,
-      "w1_pct": 0.34,
-      "m1_pct": 2.09
+      "price": 4.1556,
+      "d1_pct": 0.19,
+      "w1_pct": 0.3,
+      "m1_pct": 2.05
     },
     "USDHUF": {
-      "price": 342.278,
-      "d1_pct": -0.15,
-      "w1_pct": 0.49,
-      "m1_pct": 1.22
+      "price": 342.496,
+      "d1_pct": -0.08,
+      "w1_pct": 0.55,
+      "m1_pct": 1.28
     },
     "USDCZK": {
-      "price": 22.9716,
-      "d1_pct": 0.32,
-      "w1_pct": 0.67,
-      "m1_pct": 3.25
+      "price": 22.9836,
+      "d1_pct": 0.37,
+      "w1_pct": 0.73,
+      "m1_pct": 3.31
     },
     "USDSGD": {
-      "price": 1.3011,
-      "d1_pct": -0.0,
-      "w1_pct": 0.02,
-      "m1_pct": 0.86
+      "price": 1.3014,
+      "d1_pct": 0.03,
+      "w1_pct": 0.05,
+      "m1_pct": 0.89
     },
     "USDIDR": {
       "price": 18458.0,
@@ -349,66 +349,66 @@
       "m1_pct": 1.18
     },
     "USDTHB": {
-      "price": 34.02,
-      "d1_pct": -0.06,
-      "w1_pct": -0.03,
-      "m1_pct": -0.05
+      "price": 34.05,
+      "d1_pct": 0.03,
+      "w1_pct": 0.06,
+      "m1_pct": 0.04
     },
     "DXY": {
-      "price": 106.407,
+      "price": 106.415,
       "d1_pct": 0.33,
-      "w1_pct": 0.11,
-      "m1_pct": 2.64
+      "w1_pct": 0.12,
+      "m1_pct": 2.65
     }
   },
   "volatility": {
     "VIX (S&P 500 Vol)": {
-      "price": 16.85,
+      "price": 16.61,
       "prev_close": 14.82,
-      "change_pct": 13.7,
+      "change_pct": 12.08,
       "timestamp": "2026-12-28 00:00:00"
     },
     "VXN (Nasdaq Vol)": {
-      "price": 20.14,
-      "prev_close": 21.07,
-      "change_pct": -4.41,
-      "timestamp": "2026-12-24 00:00:00"
+      "price": 22.58,
+      "prev_close": 20.14,
+      "change_pct": 12.12,
+      "timestamp": "2026-12-28 00:00:00"
     },
     "MOVE (Bond Vol)": {
-      "price": 82.73,
-      "prev_close": 85.05,
-      "change_pct": -2.73,
-      "timestamp": "2026-12-24 00:00:00"
+      "price": 89.6202,
+      "prev_close": 82.73,
+      "change_pct": 8.33,
+      "timestamp": "2026-12-28 00:00:00"
     },
     "VIX Short-Term ETF": {
-      "price": 17.74,
+      "price": 17.495,
       "prev_close": 17.51,
-      "change_pct": 1.31,
+      "change_pct": -0.09,
       "timestamp": "2026-12-28 00:00:00"
     }
   },
   "bond_etfs": {
     "US 20Y+ Treasury": {
-      "price": 79.775,
-      "d1_pct": 0.13,
-      "w1_pct": -0.7,
-      "m1_pct": -2.21,
+      "price": 79.725,
+      "d1_pct": 0.07,
+      "w1_pct": -0.77,
+      "m1_pct": -2.27,
       "country": "US",
       "duration": "long"
     },
     "US 7-10Y Treasury": {
-      "price": 90.805,
-      "d1_pct": 0.08,
-      "w1_pct": -0.16,
-      "m1_pct": -0.67,
+      "price": 90.75,
+      "d1_pct": 0.02,
+      "w1_pct": -0.22,
+      "m1_pct": -0.73,
       "country": "US",
       "duration": "medium"
     },
     "US 1-3Y Treasury": {
-      "price": 81.145,
-      "d1_pct": 0.02,
-      "w1_pct": 0.04,
-      "m1_pct": 0.03,
+      "price": 81.1366,
+      "d1_pct": 0.01,
+      "w1_pct": 0.03,
+      "m1_pct": 0.02,
       "country": "US",
       "duration": "short"
     },
@@ -429,15 +429,43 @@
       "duration": "mixed"
     },
     "US Total Treasury": {
-      "price": 22.065,
-      "d1_pct": 0.02,
-      "w1_pct": -0.11,
-      "m1_pct": -0.6,
+      "price": 22.0561,
+      "d1_pct": -0.02,
+      "w1_pct": -0.15,
+      "m1_pct": -0.64,
       "country": "US",
       "duration": "mixed"
     }
   },
   "news": [
+    {
+      "headline": "Two Fed hikes, then a surprise cut? Here\u2019s Goldman Sachs\u2019s new 2027 playbook.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
+      "datetime": 1798470060,
+      "category": "general"
+    },
+    {
+      "headline": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "datetime": 1798470000,
+      "category": "general"
+    },
+    {
+      "headline": "Here are the painful amounts you need to save in 2027 if you really want to be wealthy \u2014 15% won\u2019t cut it",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/here-are-the-painful-amounts-you-need-to-save-in-2027-if-you-really-want-to-be-wealthy-15-wont-cut-it-ba1ab0f4?mod=mw_rss_topstories",
+      "datetime": 1798470000,
+      "category": "general"
+    },
+    {
+      "headline": "My brother took in our father \u2014 now he\u2019s evicting my sisters from our family home. What can I do?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "datetime": 1798469100,
+      "category": "general"
+    },
     {
       "headline": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
       "source": "MarketWatch",
@@ -478,34 +506,6 @@
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
       "datetime": 1798459200,
-      "category": "general"
-    },
-    {
-      "headline": "My brother took in our father \u2014 now he\u2019s evicting my sisters from our family home. What can I do?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-      "datetime": 1798453800,
-      "category": "general"
-    },
-    {
-      "headline": "Check out the holiday decor of Jonathan Scott\u2019s and Zooey Deschanel\u2019s $9.5 million L.A. home",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/check-out-the-holiday-decor-of-jonathan-scotts-and-zooey-deschanels-9-5-million-l-a-home-4aa5e4e8?mod=mw_rss_topstories",
-      "datetime": 1798452120,
-      "category": "general"
-    },
-    {
-      "headline": "Singer James Taylor reveals likely cause of fire that destroyed his Massachusetts home",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/singer-james-taylor-reveals-likely-cause-of-fire-that-destroyed-his-massachusetts-home-6188b72b?mod=mw_rss_topstories",
-      "datetime": 1798451880,
-      "category": "general"
-    },
-    {
-      "headline": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-      "datetime": 1798419720,
       "category": "general"
     },
     {
