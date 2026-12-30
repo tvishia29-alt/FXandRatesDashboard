@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:10:37.405857Z",
+  "generated_at": "2026-12-30T07:35:39.025516Z",
   "yields": {
     "US": {
       "y1m": null,
@@ -12,7 +12,7 @@
       "y7": null,
       "y10": 5.064,
       "y20": null,
-      "y30": null
+      "y30": 5.46
     },
     "US_yf": {
       "US_3M": {
@@ -32,64 +32,70 @@
         "prev_close": 5.036,
         "change_pct": 0.56,
         "timestamp": "2026-12-29 00:00:00"
+      },
+      "US_30Y": {
+        "price": 5.46,
+        "prev_close": 5.438,
+        "change_pct": 0.4,
+        "timestamp": "2026-12-29 00:00:00"
       }
     }
   },
   "commodities": {
     "gold": {
-      "price": 3577.8999,
-      "d1_pct": 0.38,
-      "w1_pct": -0.82,
-      "m1_pct": -2.4,
+      "price": 3572.8,
+      "d1_pct": 0.24,
+      "w1_pct": -0.96,
+      "m1_pct": -2.54,
       "unit": "$/oz"
     },
     "silver": {
-      "price": 41.795,
-      "d1_pct": 1.61,
-      "w1_pct": 2.0,
-      "m1_pct": -2.62,
+      "price": 41.635,
+      "d1_pct": 1.22,
+      "w1_pct": 1.61,
+      "m1_pct": -2.99,
       "unit": "$/oz"
     },
     "wti": {
-      "price": 78.04,
-      "d1_pct": -1.13,
-      "w1_pct": -7.47,
-      "m1_pct": -5.29,
+      "price": 78.01,
+      "d1_pct": -1.17,
+      "w1_pct": -7.51,
+      "m1_pct": -5.33,
       "unit": "$/bbl"
     },
     "brent": {
-      "price": 86.1,
-      "d1_pct": -3.66,
-      "w1_pct": -8.31,
-      "m1_pct": -9.99,
+      "price": 86.09,
+      "d1_pct": -3.67,
+      "w1_pct": -8.32,
+      "m1_pct": -10.0,
       "unit": "$/bbl"
     },
     "natgas": {
-      "price": 2.709,
-      "d1_pct": -12.05,
-      "w1_pct": -24.31,
-      "m1_pct": -19.92,
+      "price": 2.733,
+      "d1_pct": -11.27,
+      "w1_pct": -23.64,
+      "m1_pct": -19.21,
       "unit": "$/MMBtu"
     },
     "copper": {
-      "price": 5.491,
-      "d1_pct": 2.1,
-      "w1_pct": 1.9,
-      "m1_pct": 0.53,
+      "price": 5.487,
+      "d1_pct": 2.03,
+      "w1_pct": 1.83,
+      "m1_pct": 0.46,
       "unit": "$/lb"
     },
     "wheat": {
-      "price": 547.75,
-      "d1_pct": -0.09,
-      "w1_pct": 0.05,
-      "m1_pct": -2.27,
+      "price": 547.0,
+      "d1_pct": -0.23,
+      "w1_pct": -0.09,
+      "m1_pct": -2.41,
       "unit": "\u00a2/bu"
     },
     "corn": {
-      "price": 444.5,
-      "d1_pct": -0.28,
-      "w1_pct": 0.4,
-      "m1_pct": 0.91,
+      "price": 444.25,
+      "d1_pct": -0.34,
+      "w1_pct": 0.34,
+      "m1_pct": 0.85,
       "unit": "\u00a2/bu"
     }
   },
@@ -217,10 +223,10 @@
   },
   "fx": {
     "EURUSD": {
-      "price": 1.0627,
-      "d1_pct": -0.46,
-      "w1_pct": -0.74,
-      "m1_pct": -2.8
+      "price": 1.0628,
+      "d1_pct": -0.45,
+      "w1_pct": -0.73,
+      "m1_pct": -2.79
     },
     "GBPUSD": {
       "price": 1.2724,
@@ -229,70 +235,70 @@
       "m1_pct": -2.84
     },
     "USDJPY": {
-      "price": 162.433,
-      "d1_pct": -0.09,
-      "w1_pct": 0.46,
-      "m1_pct": 1.8
+      "price": 162.447,
+      "d1_pct": -0.08,
+      "w1_pct": 0.47,
+      "m1_pct": 1.81
     },
     "USDCHF": {
-      "price": 0.8675,
-      "d1_pct": 0.32,
-      "w1_pct": 0.21,
-      "m1_pct": 3.7
+      "price": 0.8678,
+      "d1_pct": 0.36,
+      "w1_pct": 0.25,
+      "m1_pct": 3.74
     },
     "AUDUSD": {
-      "price": 0.6488,
-      "d1_pct": -0.42,
-      "w1_pct": -0.09,
-      "m1_pct": -2.41
+      "price": 0.6486,
+      "d1_pct": -0.44,
+      "w1_pct": -0.12,
+      "m1_pct": -2.43
     },
     "NZDUSD": {
-      "price": 0.5368,
-      "d1_pct": -0.26,
-      "w1_pct": -0.08,
-      "m1_pct": -1.72
+      "price": 0.5363,
+      "d1_pct": -0.36,
+      "w1_pct": -0.18,
+      "m1_pct": -1.81
     },
     "USDCAD": {
-      "price": 1.442,
-      "d1_pct": 0.5,
-      "w1_pct": 0.39,
-      "m1_pct": 1.18
+      "price": 1.4418,
+      "d1_pct": 0.48,
+      "w1_pct": 0.38,
+      "m1_pct": 1.16
     },
     "USDSEK": {
-      "price": 10.5706,
-      "d1_pct": 0.65,
-      "w1_pct": 0.69,
-      "m1_pct": 2.99
+      "price": 10.5758,
+      "d1_pct": 0.7,
+      "w1_pct": 0.74,
+      "m1_pct": 3.04
     },
     "USDNOK": {
-      "price": 10.0077,
+      "price": 10.0078,
       "d1_pct": 0.73,
       "w1_pct": 0.61,
-      "m1_pct": 2.04
+      "m1_pct": 2.05
     },
     "USDCNY": {
-      "price": 6.6623,
+      "price": 6.6625,
       "d1_pct": -0.64,
       "w1_pct": -0.64,
-      "m1_pct": -0.03
+      "m1_pct": -0.02
     },
     "USDMXN": {
-      "price": 19.9259,
-      "d1_pct": 0.17,
-      "w1_pct": -0.08,
-      "m1_pct": 1.46
+      "price": 19.9046,
+      "d1_pct": 0.07,
+      "w1_pct": -0.19,
+      "m1_pct": 1.35
     },
     "USDBRL": {
-      "price": 5.6739,
-      "d1_pct": -0.06,
-      "w1_pct": 0.59,
-      "m1_pct": 2.09
+      "price": 5.6613,
+      "d1_pct": -0.28,
+      "w1_pct": 0.37,
+      "m1_pct": 1.87
     },
     "USDZAR": {
-      "price": 17.8996,
-      "d1_pct": 0.39,
-      "w1_pct": 1.07,
-      "m1_pct": 3.18
+      "price": 17.9072,
+      "d1_pct": 0.43,
+      "w1_pct": 1.11,
+      "m1_pct": 3.23
     },
     "USDINR": {
       "price": 93.6425,
@@ -301,58 +307,58 @@
       "m1_pct": 0.7
     },
     "USDKRW": {
-      "price": 1331.53,
-      "d1_pct": -0.42,
-      "w1_pct": 0.0,
-      "m1_pct": 0.0
+      "price": 1331.88,
+      "d1_pct": -0.39,
+      "w1_pct": 0.03,
+      "m1_pct": 0.03
     },
     "USDTRY": {
-      "price": 51.6975,
-      "d1_pct": 0.08,
+      "price": 51.6978,
+      "d1_pct": 0.09,
       "w1_pct": 0.46,
       "m1_pct": 1.78
     },
     "USDPLN": {
-      "price": 4.1701,
-      "d1_pct": 0.46,
+      "price": 4.1705,
+      "d1_pct": 0.47,
       "w1_pct": 1.0,
-      "m1_pct": 2.22
+      "m1_pct": 2.23
     },
     "USDHUF": {
-      "price": 343.206,
-      "d1_pct": 0.33,
-      "w1_pct": 0.69,
-      "m1_pct": 1.67
+      "price": 342.79,
+      "d1_pct": 0.21,
+      "w1_pct": 0.56,
+      "m1_pct": 1.55
     },
     "USDCZK": {
-      "price": 23.044,
-      "d1_pct": 0.43,
-      "w1_pct": 0.91,
-      "m1_pct": 3.25
+      "price": 23.035,
+      "d1_pct": 0.39,
+      "w1_pct": 0.87,
+      "m1_pct": 3.21
     },
     "USDSGD": {
-      "price": 1.3006,
+      "price": 1.3007,
       "d1_pct": -0.04,
-      "w1_pct": -0.0,
+      "w1_pct": 0.0,
       "m1_pct": 0.79
     },
     "USDIDR": {
-      "price": 18490.0,
-      "d1_pct": 0.16,
-      "w1_pct": 0.6,
-      "m1_pct": 0.76
+      "price": 18485.0,
+      "d1_pct": 0.13,
+      "w1_pct": 0.58,
+      "m1_pct": 0.74
     },
     "USDTHB": {
-      "price": 33.95,
-      "d1_pct": -0.21,
-      "w1_pct": -0.59,
-      "m1_pct": 0.08
+      "price": 33.96,
+      "d1_pct": -0.18,
+      "w1_pct": -0.56,
+      "m1_pct": 0.11
     },
     "DXY": {
-      "price": 106.809,
-      "d1_pct": -0.0,
-      "w1_pct": 0.66,
-      "m1_pct": 2.32
+      "price": 106.775,
+      "d1_pct": -0.03,
+      "w1_pct": 0.63,
+      "m1_pct": 2.28
     }
   },
   "volatility": {
@@ -503,17 +509,24 @@
       "category": "general"
     },
     {
-      "headline": "Discount retailer Poundstretcher on brink of administration",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-      "datetime": 1798561108,
-      "category": "general"
-    },
-    {
       "headline": "Google says cutting-edge AI code stolen in Christmas hack",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "datetime": 1798602225,
+      "category": "general"
+    },
+    {
+      "headline": "The end of the world? Why some experts are worried - and others aren't",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+      "datetime": 1798592629,
+      "category": "general"
+    },
+    {
+      "headline": "Discount retailer Poundstretcher on brink of administration",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "datetime": 1798561108,
       "category": "general"
     },
     {
@@ -563,13 +576,6 @@
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
       "datetime": 1798387779,
-      "category": "general"
-    },
-    {
-      "headline": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "datetime": 1798278653,
       "category": "general"
     }
   ],
