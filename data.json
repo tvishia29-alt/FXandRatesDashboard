@@ -1,14 +1,14 @@
 {
-  "generated_at": "2027-01-01T00:07:23.573451Z",
+  "generated_at": "2027-01-01T02:04:15.724183Z",
   "yields": {
     "US": {
       "y1m": null,
       "y3m": 4.307,
       "y6m": null,
       "y1": null,
-      "y2": null,
+      "y2": 4.568,
       "y3": null,
-      "y5": null,
+      "y5": 5.031,
       "y7": null,
       "y10": 5.2,
       "y20": null,
@@ -19,6 +19,12 @@
         "price": 4.307,
         "prev_close": 4.303,
         "change_pct": 0.09,
+        "timestamp": "2026-12-31 00:00:00"
+      },
+      "US_5Y": {
+        "price": 5.031,
+        "prev_close": 4.87,
+        "change_pct": 3.31,
         "timestamp": "2026-12-31 00:00:00"
       },
       "US_10Y": {
@@ -95,124 +101,124 @@
   },
   "etfs": {
     "S&P 500": {
-      "price": 723.41,
-      "d1_pct": -0.85,
-      "w1_pct": -1.5,
-      "m1_pct": -1.8
+      "price": 729.61,
+      "d1_pct": -0.9,
+      "w1_pct": 0.12,
+      "m1_pct": -0.13
     },
     "Nasdaq 100": {
-      "price": 662.52,
-      "d1_pct": -1.06,
-      "w1_pct": -2.18,
-      "m1_pct": -0.95
+      "price": 669.63,
+      "d1_pct": -0.75,
+      "w1_pct": 0.07,
+      "m1_pct": 1.92
     },
     "Russell 2000": {
-      "price": 259.94,
-      "d1_pct": -0.96,
-      "w1_pct": -2.56,
-      "m1_pct": -5.27
+      "price": 262.45,
+      "d1_pct": -1.55,
+      "w1_pct": -1.18,
+      "m1_pct": -3.69
     },
     "EM Equities": {
-      "price": 56.42,
-      "d1_pct": 0.09,
-      "w1_pct": -0.91,
-      "m1_pct": -5.31
+      "price": 56.37,
+      "d1_pct": -0.63,
+      "w1_pct": -0.56,
+      "m1_pct": -4.35
     },
     "China Large Cap": {
-      "price": 31.78,
-      "d1_pct": 1.05,
-      "w1_pct": 0.82,
-      "m1_pct": 1.99
+      "price": 31.45,
+      "d1_pct": 0.77,
+      "w1_pct": 0.8,
+      "m1_pct": 0.84
     },
     "Japan Equities": {
-      "price": 89.45,
-      "d1_pct": -0.37,
-      "w1_pct": -0.43,
-      "m1_pct": -1.19
+      "price": 89.78,
+      "d1_pct": 0.13,
+      "w1_pct": 0.36,
+      "m1_pct": 0.24
     },
     "Brazil Equities": {
-      "price": 29.91,
-      "d1_pct": -0.23,
-      "w1_pct": -1.06,
-      "m1_pct": -5.2
+      "price": 29.98,
+      "d1_pct": -0.89,
+      "w1_pct": 0.13,
+      "m1_pct": -6.86
     },
     "Germany Equities": {
-      "price": 40.19,
-      "d1_pct": -1.23,
-      "w1_pct": -1.23,
-      "m1_pct": -0.57
+      "price": 40.69,
+      "d1_pct": -0.17,
+      "w1_pct": 0.97,
+      "m1_pct": 1.17
     },
     "UK Equities": {
-      "price": 45.9,
-      "d1_pct": 0.17,
-      "w1_pct": -0.46,
-      "m1_pct": -0.69
+      "price": 45.82,
+      "d1_pct": -0.69,
+      "w1_pct": 0.33,
+      "m1_pct": -0.61
     },
     "US Dollar Index": {
-      "price": 30.12,
-      "d1_pct": 0.53,
-      "w1_pct": 1.24,
-      "m1_pct": 0.7
+      "price": 29.96,
+      "d1_pct": 0.13,
+      "w1_pct": 0.94,
+      "m1_pct": 0.44
     },
     "Euro ETF": {
-      "price": 97.29,
-      "d1_pct": -0.53,
-      "w1_pct": -1.24,
-      "m1_pct": -2.89
+      "price": 97.81,
+      "d1_pct": -0.3,
+      "w1_pct": -0.99,
+      "m1_pct": -2.6
     },
     "Yen ETF": {
-      "price": 56.21,
-      "d1_pct": -0.34,
-      "w1_pct": -0.67,
-      "m1_pct": -1.35
+      "price": 56.4,
+      "d1_pct": 0.27,
+      "w1_pct": -0.46,
+      "m1_pct": -1.81
     },
     "GBP ETF": {
-      "price": 121.89,
-      "d1_pct": -0.25,
-      "w1_pct": -0.63,
-      "m1_pct": -2.57
+      "price": 122.2,
+      "d1_pct": -0.24,
+      "w1_pct": -0.72,
+      "m1_pct": -2.44
     },
     "AUD ETF": {
-      "price": 64.2099,
-      "d1_pct": 0.06,
+      "price": 64.17,
+      "d1_pct": -0.34,
       "w1_pct": -0.4,
-      "m1_pct": -2.06
+      "m1_pct": -1.93
     },
     "CAD ETF": {
-      "price": 67.56,
-      "d1_pct": -0.24,
+      "price": 67.72,
+      "d1_pct": -0.18,
       "w1_pct": -0.62,
-      "m1_pct": -1.27
+      "m1_pct": -1.0
     },
     "Gold ETF": {
-      "price": 326.88,
-      "d1_pct": 1.44,
-      "w1_pct": -1.34,
-      "m1_pct": -1.13
+      "price": 322.23,
+      "d1_pct": -0.62,
+      "w1_pct": -2.26,
+      "m1_pct": -2.99
     },
     "Oil ETF": {
-      "price": 136.25,
-      "d1_pct": 4.56,
-      "w1_pct": -0.89,
-      "m1_pct": -5.09
+      "price": 130.31,
+      "d1_pct": -2.12,
+      "w1_pct": -8.61,
+      "m1_pct": -5.21
     },
     "Agriculture ETF": {
       "price": 25.43,
-      "d1_pct": 0.0,
-      "w1_pct": -1.55,
-      "m1_pct": -4.76
+      "d1_pct": -0.08,
+      "w1_pct": -0.63,
+      "m1_pct": -3.93
     },
     "Energy Sector": {
-      "price": 62.74,
-      "d1_pct": 0.11,
-      "w1_pct": 1.95,
-      "m1_pct": 0.11
+      "price": 62.67,
+      "d1_pct": -0.7,
+      "w1_pct": 1.99,
+      "m1_pct": 1.4
     },
     "Financials Sector": {
-      "price": 54.9,
+      "price": 55.43,
       "d1_pct": -0.96,
-      "w1_pct": -1.12,
-      "m1_pct": -3.04
+      "w1_pct": 0.33,
+      "m1_pct": -2.15
     }
   },
   "fx": {
@@ -265,10 +271,10 @@
       "m1_pct": 3.39
     },
     "USDNOK": {
-      "price": 10.0016,
-      "d1_pct": -0.02,
-      "w1_pct": 0.77,
-      "m1_pct": 1.7
+      "price": 10.0373,
+      "d1_pct": 0.36,
+      "w1_pct": 0.93,
+      "m1_pct": 2.23
     },
     "USDCNY": {
       "price": 6.7052,
@@ -375,34 +381,34 @@
       "timestamp": "2026-12-31 00:00:00"
     },
     "VIX Short-Term ETF": {
-      "price": 17.91,
-      "prev_close": 17.51,
-      "change_pct": 2.28,
-      "timestamp": "2026-12-31 00:00:00"
+      "price": 17.51,
+      "prev_close": 17.1,
+      "change_pct": 2.4,
+      "timestamp": "2026-12-30 00:00:00"
     }
   },
   "bond_etfs": {
     "US 20Y+ Treasury": {
-      "price": 77.79,
-      "d1_pct": -1.74,
-      "w1_pct": -2.63,
-      "m1_pct": -2.22,
+      "price": 79.17,
+      "d1_pct": -0.35,
+      "w1_pct": -0.89,
+      "m1_pct": -2.09,
       "country": "US",
       "duration": "long"
     },
     "US 7-10Y Treasury": {
-      "price": 89.62,
-      "d1_pct": -1.02,
-      "w1_pct": -1.25,
-      "m1_pct": -0.63,
+      "price": 90.54,
+      "d1_pct": 0.03,
+      "w1_pct": -0.24,
+      "m1_pct": -0.49,
       "country": "US",
       "duration": "medium"
     },
     "US 1-3Y Treasury": {
-      "price": 80.92,
-      "d1_pct": -0.28,
-      "w1_pct": -0.2,
-      "m1_pct": 0.07,
+      "price": 81.15,
+      "d1_pct": 0.05,
+      "w1_pct": 0.1,
+      "m1_pct": 0.17,
       "country": "US",
       "duration": "short"
     },
@@ -423,10 +429,10 @@
       "duration": "mixed"
     },
     "US Total Treasury": {
-      "price": 21.88,
-      "d1_pct": -0.68,
-      "w1_pct": -0.77,
-      "m1_pct": -0.43,
+      "price": 22.03,
+      "d1_pct": 0.0,
+      "w1_pct": -0.14,
+      "m1_pct": -0.35,
       "country": "US",
       "duration": "mixed"
     }
