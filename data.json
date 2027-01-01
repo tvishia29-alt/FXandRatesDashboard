@@ -1,14 +1,14 @@
 {
-  "generated_at": "2027-01-01T20:05:14.180758Z",
+  "generated_at": "2027-01-01T22:04:34.560867Z",
   "yields": {
     "US": {
       "y1m": null,
       "y3m": 4.307,
       "y6m": null,
       "y1": null,
-      "y2": null,
+      "y2": 4.568,
       "y3": null,
-      "y5": null,
+      "y5": 5.031,
       "y7": null,
       "y10": 5.2,
       "y20": null,
@@ -19,6 +19,12 @@
         "price": 4.307,
         "prev_close": 4.303,
         "change_pct": 0.09,
+        "timestamp": "2026-12-31 00:00:00"
+      },
+      "US_5Y": {
+        "price": 5.031,
+        "prev_close": 4.87,
+        "change_pct": 3.31,
         "timestamp": "2026-12-31 00:00:00"
       },
       "US_10Y": {
@@ -217,16 +223,16 @@
   },
   "fx": {
     "EURUSD": {
-      "price": 1.0552,
-      "d1_pct": -0.43,
-      "w1_pct": -1.15,
-      "m1_pct": -2.82
+      "price": 1.0544,
+      "d1_pct": -0.5,
+      "w1_pct": -1.22,
+      "m1_pct": -2.9
     },
     "GBPUSD": {
-      "price": 1.2667,
-      "d1_pct": -0.27,
-      "w1_pct": -0.65,
-      "m1_pct": -2.68
+      "price": 1.2677,
+      "d1_pct": -0.19,
+      "w1_pct": -0.57,
+      "m1_pct": -2.6
     },
     "USDJPY": {
       "price": 162.55,
@@ -289,10 +295,10 @@
       "m1_pct": 2.05
     },
     "USDZAR": {
-      "price": 17.9729,
-      "d1_pct": 0.51,
-      "w1_pct": 1.01,
-      "m1_pct": 3.54
+      "price": 18.0398,
+      "d1_pct": 0.37,
+      "w1_pct": 1.46,
+      "m1_pct": 3.6
     },
     "USDINR": {
       "price": 93.555,
@@ -433,16 +439,16 @@
   },
   "news": [
     {
-      "headline": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-      "datetime": 1798826640,
-      "category": "general"
-    },
-    {
       "headline": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+      "datetime": 1798835400,
+      "category": "general"
+    },
+    {
+      "headline": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
       "datetime": 1798826640,
       "category": "general"
     },
