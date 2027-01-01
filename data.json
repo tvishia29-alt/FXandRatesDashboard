@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T15:35:40.458352Z",
+  "generated_at": "2027-01-01T16:11:06.323968Z",
   "yields": {
     "US": {
       "y1m": null,
-      "y3m": null,
+      "y3m": 4.307,
       "y6m": null,
       "y1": null,
-      "y2": 4.881,
+      "y2": 4.568,
       "y3": null,
       "y5": 5.031,
       "y7": null,
@@ -15,6 +15,12 @@
       "y30": 5.581
     },
     "US_yf": {
+      "US_3M": {
+        "price": 4.307,
+        "prev_close": 4.303,
+        "change_pct": 0.09,
+        "timestamp": "2026-12-31 00:00:00"
+      },
       "US_5Y": {
         "price": 5.031,
         "prev_close": 4.87,
@@ -271,10 +277,10 @@
       "m1_pct": 2.23
     },
     "USDCNY": {
-      "price": 6.665,
-      "d1_pct": -0.6,
-      "w1_pct": -0.6,
-      "m1_pct": 0.03
+      "price": 6.6543,
+      "d1_pct": -0.76,
+      "w1_pct": -0.76,
+      "m1_pct": -0.14
     },
     "USDMXN": {
       "price": 20.0189,
@@ -433,6 +439,34 @@
   },
   "news": [
     {
+      "headline": "My friend of 35 years is obsessed with other people\u2019s money. Should I end our friendship in the New Year?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "datetime": 1798819260,
+      "category": "general"
+    },
+    {
+      "headline": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "datetime": 1798819200,
+      "category": "general"
+    },
+    {
+      "headline": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "datetime": 1798818300,
+      "category": "general"
+    },
+    {
+      "headline": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+      "datetime": 1798817700,
+      "category": "general"
+    },
+    {
       "headline": "My brother took in our father \u2014 but now he\u2019s evicting my two sisters from our family home. What can I do?",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
@@ -461,13 +495,6 @@
       "category": "general"
     },
     {
-      "headline": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-      "datetime": 1798805760,
-      "category": "general"
-    },
-    {
       "headline": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
@@ -475,31 +502,10 @@
       "category": "general"
     },
     {
-      "headline": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "datetime": 1798803000,
-      "category": "general"
-    },
-    {
       "headline": "Social Security\u2019s future, Dolly Parton\u2019s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
       "datetime": 1798750740,
-      "category": "general"
-    },
-    {
-      "headline": "Nvidia\u2019s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
-      "datetime": 1798749300,
-      "category": "general"
-    },
-    {
-      "headline": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-      "datetime": 1798742580,
       "category": "general"
     },
     {
