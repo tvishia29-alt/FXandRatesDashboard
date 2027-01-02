@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:04:34.560867Z",
+  "generated_at": "2027-01-02T00:06:19.929239Z",
   "yields": {
     "US": {
       "y1m": null,
@@ -10,7 +10,7 @@
       "y3": null,
       "y5": 5.031,
       "y7": null,
-      "y10": 5.2,
+      "y10": null,
       "y20": null,
       "y30": 5.581
     },
@@ -25,12 +25,6 @@
         "price": 5.031,
         "prev_close": 4.87,
         "change_pct": 3.31,
-        "timestamp": "2026-12-31 00:00:00"
-      },
-      "US_10Y": {
-        "price": 5.2,
-        "prev_close": 5.056,
-        "change_pct": 2.85,
         "timestamp": "2026-12-31 00:00:00"
       },
       "US_30Y": {
@@ -223,28 +217,28 @@
   },
   "fx": {
     "EURUSD": {
-      "price": 1.0544,
-      "d1_pct": -0.5,
-      "w1_pct": -1.22,
-      "m1_pct": -2.9
+      "price": 1.0597,
+      "d1_pct": -0.3,
+      "w1_pct": -0.99,
+      "m1_pct": -2.63
     },
     "GBPUSD": {
-      "price": 1.2677,
-      "d1_pct": -0.19,
-      "w1_pct": -0.57,
-      "m1_pct": -2.6
+      "price": 1.2701,
+      "d1_pct": -0.25,
+      "w1_pct": -0.76,
+      "m1_pct": -2.61
     },
     "USDJPY": {
-      "price": 162.55,
-      "d1_pct": 0.08,
-      "w1_pct": 0.46,
-      "m1_pct": 1.14
+      "price": 162.427,
+      "d1_pct": -0.19,
+      "w1_pct": 0.51,
+      "m1_pct": 1.76
     },
     "USDCHF": {
-      "price": 0.8743,
-      "d1_pct": 0.63,
-      "w1_pct": 1.03,
-      "m1_pct": 3.22
+      "price": 0.8689,
+      "d1_pct": 0.12,
+      "w1_pct": 0.47,
+      "m1_pct": 3.26
     },
     "AUDUSD": {
       "price": 0.6478,
@@ -283,40 +277,40 @@
       "m1_pct": -0.14
     },
     "USDMXN": {
-      "price": 20.0189,
-      "d1_pct": 0.02,
-      "w1_pct": 0.53,
-      "m1_pct": 1.84
+      "price": 20.0152,
+      "d1_pct": 0.55,
+      "w1_pct": 0.36,
+      "m1_pct": 1.71
     },
     "USDBRL": {
-      "price": 5.7054,
-      "d1_pct": -0.2,
-      "w1_pct": 1.07,
-      "m1_pct": 2.05
+      "price": 5.7166,
+      "d1_pct": 0.77,
+      "w1_pct": 1.03,
+      "m1_pct": 2.68
     },
     "USDZAR": {
-      "price": 18.0398,
-      "d1_pct": 0.37,
-      "w1_pct": 1.46,
-      "m1_pct": 3.6
+      "price": 17.9729,
+      "d1_pct": 0.51,
+      "w1_pct": 1.01,
+      "m1_pct": 3.54
     },
     "USDINR": {
-      "price": 93.555,
-      "d1_pct": -0.13,
-      "w1_pct": 0.76,
-      "m1_pct": 1.11
+      "price": 93.6813,
+      "d1_pct": 0.12,
+      "w1_pct": 1.01,
+      "m1_pct": 1.53
     },
     "USDKRW": {
-      "price": 1326.8,
-      "d1_pct": -0.51,
-      "w1_pct": -0.71,
-      "m1_pct": -0.05
+      "price": 1333.61,
+      "d1_pct": 0.23,
+      "w1_pct": -0.2,
+      "m1_pct": 0.73
     },
     "USDTRY": {
-      "price": 51.8364,
-      "d1_pct": 0.09,
-      "w1_pct": 0.43,
-      "m1_pct": 1.93
+      "price": 51.7888,
+      "d1_pct": 0.19,
+      "w1_pct": 0.59,
+      "m1_pct": 1.89
     },
     "USDPLN": {
       "price": 4.1901,
@@ -331,10 +325,10 @@
       "m1_pct": 0.97
     },
     "USDCZK": {
-      "price": 23.1607,
-      "d1_pct": 0.32,
-      "w1_pct": 1.15,
-      "m1_pct": 3.42
+      "price": 23.086,
+      "d1_pct": 0.2,
+      "w1_pct": 1.14,
+      "m1_pct": 3.1
     },
     "USDSGD": {
       "price": 1.3041,
@@ -343,10 +337,10 @@
       "m1_pct": 0.86
     },
     "USDIDR": {
-      "price": 18418.0,
-      "d1_pct": -0.32,
-      "w1_pct": -0.17,
-      "m1_pct": 3.17
+      "price": 18478.0,
+      "d1_pct": 0.03,
+      "w1_pct": 0.42,
+      "m1_pct": 1.25
     },
     "USDTHB": {
       "price": 34.0,
@@ -581,7 +575,7 @@
   ],
   "calendar": [
     {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "time": "08:30",
       "ctry": "\ud83c\uddfa\ud83c\uddf8",
       "ev": "[Calendar sources unavailable]",
